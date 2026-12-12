@@ -1,1956 +1,1980 @@
 {
   "label": "Nifty Microcap 250",
-  "generated": "2026-12-05 12:00 UTC",
+  "generated": "2026-12-12 18:14 UTC",
   "screened": [
     {
       "Symbol": "GREAVESCOT",
-      "Current_Price": 345.15,
-      "Daily_RSI": 81.54,
-      "Weekly_RSI": 76.29,
-      "Monthly_RSI": 66.98,
-      "ADX": 53.77,
-      "EMA_150": 216.92,
-      "EMA_200": 211.06,
-      "Avg_Volume": 8261939,
-      "MarketCap_Cr": 7988.0
+      "Current_Price": 342.35,
+      "Daily_RSI": 72.69,
+      "Weekly_RSI": 75.29,
+      "Monthly_RSI": 66.87,
+      "ADX": 57.81,
+      "EMA_150": 225.41,
+      "EMA_200": 218.13,
+      "Avg_Volume": 8616920,
+      "MarketCap_Cr": 7954.0
+    },
+    {
+      "Symbol": "SOUTHBANK",
+      "Current_Price": 56.37,
+      "Daily_RSI": 48.07,
+      "Weekly_RSI": 62.69,
+      "Monthly_RSI": 75.99,
+      "ADX": 23.14,
+      "EMA_150": 49.26,
+      "EMA_200": 47.23,
+      "Avg_Volume": 15335663,
+      "MarketCap_Cr": 14866.0
     },
     {
       "Symbol": "NEOGEN",
-      "Current_Price": 2910.9,
-      "Daily_RSI": 59.75,
-      "Weekly_RSI": 70.79,
-      "Monthly_RSI": 69.49,
-      "ADX": 30.23,
-      "EMA_150": 2223.78,
-      "EMA_200": 2114.07,
-      "Avg_Volume": 157539,
-      "MarketCap_Cr": 8817.0
+      "Current_Price": 2887.3,
+      "Daily_RSI": 54.08,
+      "Weekly_RSI": 68.66,
+      "Monthly_RSI": 68.09,
+      "ADX": 31.95,
+      "EMA_150": 2274.49,
+      "EMA_200": 2158.73,
+      "Avg_Volume": 149168,
+      "MarketCap_Cr": 8637.0
     },
     {
       "Symbol": "PGIL",
-      "Current_Price": 1509.4,
-      "Daily_RSI": 65.35,
-      "Weekly_RSI": 73.21,
-      "Monthly_RSI": 76.89,
-      "ADX": 29.41,
-      "EMA_150": 1145.91,
-      "EMA_200": 1083.63,
-      "Avg_Volume": 209417,
-      "MarketCap_Cr": 13923.0
+      "Current_Price": 1565.4,
+      "Daily_RSI": 69.55,
+      "Weekly_RSI": 75.32,
+      "Monthly_RSI": 78.85,
+      "ADX": 32.89,
+      "EMA_150": 1171.79,
+      "EMA_200": 1106.31,
+      "Avg_Volume": 213894,
+      "MarketCap_Cr": 14469.0
+    },
+    {
+      "Symbol": "QPOWER",
+      "Current_Price": 1709.1,
+      "Daily_RSI": 60.93,
+      "Weekly_RSI": 66.78,
+      "Monthly_RSI": 69.58,
+      "ADX": 20.76,
+      "EMA_150": 1352.26,
+      "EMA_200": 1277.9,
+      "Avg_Volume": 340655,
+      "MarketCap_Cr": 14093.0
     },
     {
       "Symbol": "ICIL",
-      "Current_Price": 681.5,
-      "Daily_RSI": 81.49,
-      "Weekly_RSI": 80.7,
-      "Monthly_RSI": 75.66,
-      "ADX": 54.17,
-      "EMA_150": 437.43,
-      "EMA_200": 413.35,
-      "Avg_Volume": 1302228,
-      "MarketCap_Cr": 13507.0
+      "Current_Price": 683.45,
+      "Daily_RSI": 72.9,
+      "Weekly_RSI": 80.91,
+      "Monthly_RSI": 75.81,
+      "ADX": 57.4,
+      "EMA_150": 453.46,
+      "EMA_200": 426.91,
+      "Avg_Volume": 1343198,
+      "MarketCap_Cr": 13587.0
     },
     {
       "Symbol": "PARAS",
-      "Current_Price": 1533.5,
-      "Daily_RSI": 74.96,
-      "Weekly_RSI": 67.01,
-      "Monthly_RSI": 68.71,
-      "ADX": 21.33,
-      "EMA_150": 1198.57,
-      "EMA_200": 1140.09,
-      "Avg_Volume": 1548095,
-      "MarketCap_Cr": 12370.0
+      "Current_Price": 1530.6,
+      "Daily_RSI": 69.96,
+      "Weekly_RSI": 66.86,
+      "Monthly_RSI": 68.65,
+      "ADX": 31.22,
+      "EMA_150": 1218.57,
+      "EMA_200": 1158.06,
+      "Avg_Volume": 1789812,
+      "MarketCap_Cr": 12348.0
     },
     {
       "Symbol": "AARTIPHARM",
-      "Current_Price": 1119.5,
-      "Daily_RSI": 75.21,
-      "Weekly_RSI": 72.63,
-      "Monthly_RSI": 67.83,
-      "ADX": 46.32,
-      "EMA_150": 846.85,
-      "EMA_200": 825.44,
-      "Avg_Volume": 694098,
-      "MarketCap_Cr": 10310.0
+      "Current_Price": 1184.8,
+      "Daily_RSI": 75.35,
+      "Weekly_RSI": 74.72,
+      "Monthly_RSI": 69.16,
+      "ADX": 51.79,
+      "EMA_150": 865.67,
+      "EMA_200": 840.44,
+      "Avg_Volume": 733179,
+      "MarketCap_Cr": 10748.0
     },
     {
       "Symbol": "ASTRAMICRO",
-      "Current_Price": 1727.5,
-      "Daily_RSI": 57.12,
-      "Weekly_RSI": 60.14,
-      "Monthly_RSI": 67.65,
-      "ADX": 20.4,
-      "EMA_150": 1544.93,
-      "EMA_200": 1479.41,
-      "Avg_Volume": 390059,
-      "MarketCap_Cr": 16414.0
+      "Current_Price": 1784.4,
+      "Daily_RSI": 60.5,
+      "Weekly_RSI": 63.35,
+      "Monthly_RSI": 69.25,
+      "ADX": 22.65,
+      "EMA_150": 1558.23,
+      "EMA_200": 1492.73,
+      "Avg_Volume": 419837,
+      "MarketCap_Cr": 17394.0
     },
     {
       "Symbol": "YATHARTH",
-      "Current_Price": 1145.4,
-      "Daily_RSI": 68.72,
-      "Weekly_RSI": 66.58,
-      "Monthly_RSI": 69.26,
-      "ADX": 37.63,
-      "EMA_150": 935.77,
-      "EMA_200": 898.8,
-      "Avg_Volume": 282921,
-      "MarketCap_Cr": 11043.0
+      "Current_Price": 1098.2,
+      "Daily_RSI": 55.6,
+      "Weekly_RSI": 60.6,
+      "Monthly_RSI": 67.05,
+      "ADX": 33.48,
+      "EMA_150": 945.91,
+      "EMA_200": 908.34,
+      "Avg_Volume": 264513,
+      "MarketCap_Cr": 10512.0
+    },
+    {
+      "Symbol": "BANCOINDIA",
+      "Current_Price": 798.1,
+      "Daily_RSI": 79.2,
+      "Weekly_RSI": 68.77,
+      "Monthly_RSI": 64.75,
+      "ADX": 38.05,
+      "EMA_150": 635.51,
+      "EMA_200": 630.19,
+      "Avg_Volume": 1069239,
+      "MarketCap_Cr": 11214.0
     },
     {
       "Symbol": "INDGN",
-      "Current_Price": 681.85,
-      "Daily_RSI": 68.34,
-      "Weekly_RSI": 71.01,
-      "Monthly_RSI": 64.64,
-      "ADX": 34.1,
-      "EMA_150": 577.45,
-      "EMA_200": 567.19,
-      "Avg_Volume": 700338,
-      "MarketCap_Cr": 16472.0
+      "Current_Price": 696.65,
+      "Daily_RSI": 66.35,
+      "Weekly_RSI": 72.36,
+      "Monthly_RSI": 65.5,
+      "ADX": 42.61,
+      "EMA_150": 585.09,
+      "EMA_200": 573.21,
+      "Avg_Volume": 711376,
+      "MarketCap_Cr": 16737.0
     },
     {
       "Symbol": "MBAPL",
-      "Current_Price": 194.94,
-      "Daily_RSI": 57.12,
-      "Weekly_RSI": 73.42,
-      "Monthly_RSI": 90.2,
-      "ADX": 38.53,
-      "EMA_150": 154.38,
-      "EMA_200": 144.31,
-      "Avg_Volume": 1067612,
-      "MarketCap_Cr": 8543.0
+      "Current_Price": 193.38,
+      "Daily_RSI": 54.71,
+      "Weekly_RSI": 71.69,
+      "Monthly_RSI": 90.05,
+      "ADX": 36.26,
+      "EMA_150": 156.91,
+      "EMA_200": 146.71,
+      "Avg_Volume": 1029343,
+      "MarketCap_Cr": 8467.0
     },
     {
-      "Symbol": "SAREGAMA",
-      "Current_Price": 615.65,
-      "Daily_RSI": 52.54,
-      "Weekly_RSI": 66.95,
-      "Monthly_RSI": 66.29,
-      "ADX": 29.45,
-      "EMA_150": 512.0,
-      "EMA_200": 495.52,
-      "Avg_Volume": 1711880,
-      "MarketCap_Cr": 11830.0
-    },
-    {
-      "Symbol": "TIPSMUSIC",
-      "Current_Price": 812.85,
-      "Daily_RSI": 60.31,
-      "Weekly_RSI": 66.02,
-      "Monthly_RSI": 67.6,
-      "ADX": 22.23,
-      "EMA_150": 685.89,
-      "EMA_200": 669.74,
-      "Avg_Volume": 443800,
-      "MarketCap_Cr": 10332.0
+      "Symbol": "RBA",
+      "Current_Price": 95.45,
+      "Daily_RSI": 58.52,
+      "Weekly_RSI": 62.87,
+      "Monthly_RSI": 57.01,
+      "ADX": 31.29,
+      "EMA_150": 85.41,
+      "EMA_200": 83.13,
+      "Avg_Volume": 4214152,
+      "MarketCap_Cr": 6795.0
     },
     {
       "Symbol": "METROPOLIS",
-      "Current_Price": 620.3,
-      "Daily_RSI": 70.22,
-      "Weekly_RSI": 64.37,
-      "Monthly_RSI": 64.37,
-      "ADX": 39.57,
-      "EMA_150": 550.03,
-      "EMA_200": 541.21,
-      "Avg_Volume": 306335,
-      "MarketCap_Cr": 12789.0
+      "Current_Price": 605.55,
+      "Daily_RSI": 57.14,
+      "Weekly_RSI": 61.01,
+      "Monthly_RSI": 63.42,
+      "ADX": 42.82,
+      "EMA_150": 554.57,
+      "EMA_200": 545.25,
+      "Avg_Volume": 325107,
+      "MarketCap_Cr": 12579.0
     },
     {
       "Symbol": "LUMAXTECH",
-      "Current_Price": 2339.3,
-      "Daily_RSI": 55.52,
-      "Weekly_RSI": 65.73,
-      "Monthly_RSI": 71.2,
-      "ADX": 46.25,
-      "EMA_150": 1904.33,
-      "EMA_200": 1815.16,
-      "Avg_Volume": 207685,
-      "MarketCap_Cr": 15969.0
+      "Current_Price": 2399.6,
+      "Daily_RSI": 58.98,
+      "Weekly_RSI": 67.35,
+      "Monthly_RSI": 73.16,
+      "ADX": 40.79,
+      "EMA_150": 1932.39,
+      "EMA_200": 1841.07,
+      "Avg_Volume": 179424,
+      "MarketCap_Cr": 16378.0
     },
     {
       "Symbol": "AKUMS",
-      "Current_Price": 850.9,
-      "Daily_RSI": 72.82,
-      "Weekly_RSI": 66.18,
-      "Monthly_RSI": 65.97,
-      "ADX": 24.61,
-      "EMA_150": 690.25,
-      "EMA_200": 663.68,
-      "Avg_Volume": 318268,
-      "MarketCap_Cr": 13044.0
+      "Current_Price": 900.5,
+      "Daily_RSI": 75.71,
+      "Weekly_RSI": 69.53,
+      "Monthly_RSI": 68.27,
+      "ADX": 35.96,
+      "EMA_150": 703.51,
+      "EMA_200": 675.01,
+      "Avg_Volume": 371715,
+      "MarketCap_Cr": 13805.0
     },
     {
       "Symbol": "PDSL",
-      "Current_Price": 465.35,
-      "Daily_RSI": 71.24,
-      "Weekly_RSI": 75.31,
-      "Monthly_RSI": 59.06,
-      "ADX": 57.59,
-      "EMA_150": 359.9,
-      "EMA_200": 356.25,
-      "Avg_Volume": 1114438,
-      "MarketCap_Cr": 6574.0
+      "Current_Price": 460.25,
+      "Daily_RSI": 61.75,
+      "Weekly_RSI": 73.3,
+      "Monthly_RSI": 58.43,
+      "ADX": 62.57,
+      "EMA_150": 367.01,
+      "EMA_200": 362.02,
+      "Avg_Volume": 1224763,
+      "MarketCap_Cr": 6498.0
     }
   ],
   "rsi_summary": [
     {
       "Symbol": "V2RETAIL",
-      "Current_Price": 146.91,
-      "Daily_RSI": 43.94,
-      "Weekly_RSI": 35.11,
-      "Monthly_RSI": 43.38
+      "Current_Price": 140.81,
+      "Daily_RSI": 40.29,
+      "Weekly_RSI": 33.59,
+      "Monthly_RSI": 41.94
     },
     {
       "Symbol": "THYROCARE",
-      "Current_Price": 525.1,
-      "Daily_RSI": 55.69,
-      "Weekly_RSI": 52.76,
-      "Monthly_RSI": 59.24
+      "Current_Price": 498.25,
+      "Daily_RSI": 42.85,
+      "Weekly_RSI": 47.76,
+      "Monthly_RSI": 56.9
     },
     {
       "Symbol": "GREAVESCOT",
-      "Current_Price": 345.15,
-      "Daily_RSI": 81.54,
-      "Weekly_RSI": 76.29,
-      "Monthly_RSI": 66.98
+      "Current_Price": 342.35,
+      "Daily_RSI": 72.69,
+      "Weekly_RSI": 75.29,
+      "Monthly_RSI": 66.87
     },
     {
       "Symbol": "APOLLO",
-      "Current_Price": 447.55,
-      "Daily_RSI": 55.44,
-      "Weekly_RSI": 58.25,
-      "Monthly_RSI": 71.3
+      "Current_Price": 433.7,
+      "Daily_RSI": 49.09,
+      "Weekly_RSI": 55.87,
+      "Monthly_RSI": 69.65
     },
     {
       "Symbol": "PCJEWELLER",
-      "Current_Price": 15.16,
-      "Daily_RSI": 55.53,
-      "Weekly_RSI": 59.51,
-      "Monthly_RSI": 61.61
+      "Current_Price": 13.86,
+      "Daily_RSI": 40.25,
+      "Weekly_RSI": 53.85,
+      "Monthly_RSI": 58.64
     },
     {
       "Symbol": "SHADOWFAX",
-      "Current_Price": 315.4,
-      "Daily_RSI": 61.59,
-      "Weekly_RSI": 71.66,
+      "Current_Price": 323.1,
+      "Daily_RSI": 64.12,
+      "Weekly_RSI": 73.32,
       "Monthly_RSI": null
     },
     {
       "Symbol": "DBL",
-      "Current_Price": 388.2,
-      "Daily_RSI": 45.72,
-      "Weekly_RSI": 43.81,
-      "Monthly_RSI": 44.49
+      "Current_Price": 385.45,
+      "Daily_RSI": 44.88,
+      "Weekly_RSI": 43.3,
+      "Monthly_RSI": 44.25
     },
     {
       "Symbol": "SGMART",
-      "Current_Price": 803.45,
-      "Daily_RSI": 42.9,
-      "Weekly_RSI": 52.74,
-      "Monthly_RSI": 76.0
+      "Current_Price": 801.15,
+      "Daily_RSI": 42.93,
+      "Weekly_RSI": 52.52,
+      "Monthly_RSI": 75.58
     },
     {
       "Symbol": "SOUTHBANK",
-      "Current_Price": 54.97,
-      "Daily_RSI": 42.32,
-      "Weekly_RSI": 60.51,
-      "Monthly_RSI": 72.89
+      "Current_Price": 56.37,
+      "Daily_RSI": 48.07,
+      "Weekly_RSI": 62.69,
+      "Monthly_RSI": 75.99
     },
     {
       "Symbol": "SKYGOLD",
-      "Current_Price": 893.45,
-      "Daily_RSI": 48.19,
-      "Weekly_RSI": 57.6,
-      "Monthly_RSI": 82.95
+      "Current_Price": 886.8,
+      "Daily_RSI": 47.28,
+      "Weekly_RSI": 56.73,
+      "Monthly_RSI": 82.63
     },
     {
       "Symbol": "KPIGREEN",
-      "Current_Price": 314.7,
-      "Daily_RSI": 51.0,
-      "Weekly_RSI": 43.23,
-      "Monthly_RSI": 44.21
+      "Current_Price": 298.5,
+      "Daily_RSI": 42.15,
+      "Weekly_RSI": 40.5,
+      "Monthly_RSI": 43.19
     },
     {
       "Symbol": "UJJIVANSFB",
-      "Current_Price": 54.3,
-      "Daily_RSI": 35.14,
-      "Weekly_RSI": 40.51,
-      "Monthly_RSI": 51.12
+      "Current_Price": 52.4,
+      "Daily_RSI": 31.07,
+      "Weekly_RSI": 38.36,
+      "Monthly_RSI": 49.76
     },
     {
       "Symbol": "SHILPAMED",
-      "Current_Price": 913.45,
-      "Daily_RSI": 51.39,
-      "Weekly_RSI": 58.7,
-      "Monthly_RSI": 72.45
+      "Current_Price": 895.9,
+      "Daily_RSI": 48.57,
+      "Weekly_RSI": 56.17,
+      "Monthly_RSI": 71.43
     },
     {
       "Symbol": "IIFLCAPS",
-      "Current_Price": 347.05,
-      "Daily_RSI": 52.79,
-      "Weekly_RSI": 54.0,
-      "Monthly_RSI": 59.11
+      "Current_Price": 317.15,
+      "Daily_RSI": 32.8,
+      "Weekly_RSI": 43.08,
+      "Monthly_RSI": 53.71
     },
     {
       "Symbol": "KISSHT",
-      "Current_Price": 322.35,
-      "Daily_RSI": 42.84,
-      "Weekly_RSI": 51.88,
+      "Current_Price": 327.5,
+      "Daily_RSI": 46.95,
+      "Weekly_RSI": 53.47,
       "Monthly_RSI": null
     },
     {
       "Symbol": "E2E",
-      "Current_Price": 507.9,
-      "Daily_RSI": 45.97,
-      "Weekly_RSI": 48.95,
-      "Monthly_RSI": 61.42
+      "Current_Price": 462.0,
+      "Daily_RSI": 38.24,
+      "Weekly_RSI": 44.8,
+      "Monthly_RSI": 57.85
     },
     {
       "Symbol": "SMLMAH",
-      "Current_Price": 4446.7,
-      "Daily_RSI": 37.46,
-      "Weekly_RSI": 44.85,
-      "Monthly_RSI": 55.24
+      "Current_Price": 4394.8,
+      "Daily_RSI": 37.59,
+      "Weekly_RSI": 44.01,
+      "Monthly_RSI": 54.57
     },
     {
       "Symbol": "DIACABS",
-      "Current_Price": 381.95,
-      "Daily_RSI": 59.78,
-      "Weekly_RSI": 64.44,
-      "Monthly_RSI": 81.04
+      "Current_Price": 417.15,
+      "Daily_RSI": 69.33,
+      "Weekly_RSI": 69.31,
+      "Monthly_RSI": 83.06
     },
     {
       "Symbol": "TIMETECHNO",
-      "Current_Price": 205.73,
-      "Daily_RSI": 63.67,
-      "Weekly_RSI": 62.12,
-      "Monthly_RSI": 55.79
+      "Current_Price": 201.57,
+      "Daily_RSI": 55.86,
+      "Weekly_RSI": 58.87,
+      "Monthly_RSI": 54.64
     },
     {
       "Symbol": "EBGNG",
-      "Current_Price": 521.25,
-      "Daily_RSI": 39.86,
-      "Weekly_RSI": 44.82,
-      "Monthly_RSI": 56.01
+      "Current_Price": 480.8,
+      "Daily_RSI": 32.47,
+      "Weekly_RSI": 41.54,
+      "Monthly_RSI": 52.93
     },
     {
       "Symbol": "PNGJL",
-      "Current_Price": 568.7,
-      "Daily_RSI": 44.12,
-      "Weekly_RSI": 46.23,
-      "Monthly_RSI": 46.83
+      "Current_Price": 578.65,
+      "Daily_RSI": 48.19,
+      "Weekly_RSI": 46.77,
+      "Monthly_RSI": 47.07
     },
     {
       "Symbol": "NEOGEN",
-      "Current_Price": 2910.9,
-      "Daily_RSI": 59.75,
-      "Weekly_RSI": 70.79,
-      "Monthly_RSI": 69.49
+      "Current_Price": 2887.3,
+      "Daily_RSI": 54.08,
+      "Weekly_RSI": 68.66,
+      "Monthly_RSI": 68.09
     },
     {
       "Symbol": "GOKEX",
-      "Current_Price": 778.0,
-      "Daily_RSI": 59.62,
-      "Weekly_RSI": 54.44,
-      "Monthly_RSI": 50.99
+      "Current_Price": 887.65,
+      "Daily_RSI": 74.58,
+      "Weekly_RSI": 63.62,
+      "Monthly_RSI": 55.19
     },
     {
       "Symbol": "AEQUS",
-      "Current_Price": 242.29,
-      "Daily_RSI": 56.96,
-      "Weekly_RSI": 54.54,
+      "Current_Price": 225.25,
+      "Daily_RSI": 44.27,
+      "Weekly_RSI": 49.44,
       "Monthly_RSI": null
     },
     {
       "Symbol": "AEROFLEX",
-      "Current_Price": 505.5,
-      "Daily_RSI": 52.66,
-      "Weekly_RSI": 55.59,
-      "Monthly_RSI": 73.06
+      "Current_Price": 469.4,
+      "Daily_RSI": 41.43,
+      "Weekly_RSI": 51.06,
+      "Monthly_RSI": 69.23
     },
     {
       "Symbol": "TANLA",
-      "Current_Price": 643.3,
-      "Daily_RSI": 50.98,
-      "Weekly_RSI": 59.04,
-      "Monthly_RSI": 53.56
+      "Current_Price": 642.4,
+      "Daily_RSI": 49.38,
+      "Weekly_RSI": 58.76,
+      "Monthly_RSI": 53.42
     },
     {
       "Symbol": "AVALON",
-      "Current_Price": 1974.8,
-      "Daily_RSI": 51.71,
-      "Weekly_RSI": 52.8,
-      "Monthly_RSI": 67.85
+      "Current_Price": 2120.4,
+      "Daily_RSI": 56.63,
+      "Weekly_RSI": 57.11,
+      "Monthly_RSI": 70.56
     },
     {
       "Symbol": "PGIL",
-      "Current_Price": 1509.4,
-      "Daily_RSI": 65.35,
-      "Weekly_RSI": 73.21,
-      "Monthly_RSI": 76.89
+      "Current_Price": 1565.4,
+      "Daily_RSI": 69.55,
+      "Weekly_RSI": 75.32,
+      "Monthly_RSI": 78.85
     },
     {
       "Symbol": "EDELWEISS",
-      "Current_Price": 118.22,
-      "Daily_RSI": 35.76,
-      "Weekly_RSI": 45.74,
-      "Monthly_RSI": 54.61
+      "Current_Price": 120.47,
+      "Daily_RSI": 45.53,
+      "Weekly_RSI": 47.41,
+      "Monthly_RSI": 55.61
     },
     {
       "Symbol": "PRICOLLTD",
-      "Current_Price": 621.2,
-      "Daily_RSI": 43.58,
-      "Weekly_RSI": 44.41,
-      "Monthly_RSI": 54.72
+      "Current_Price": 632.3,
+      "Daily_RSI": 47.08,
+      "Weekly_RSI": 45.86,
+      "Monthly_RSI": 55.44
     },
     {
       "Symbol": "QPOWER",
-      "Current_Price": 1712.4,
-      "Daily_RSI": 65.86,
-      "Weekly_RSI": 67.01,
-      "Monthly_RSI": 69.68
+      "Current_Price": 1709.1,
+      "Daily_RSI": 60.93,
+      "Weekly_RSI": 66.78,
+      "Monthly_RSI": 69.58
     },
     {
       "Symbol": "ICIL",
-      "Current_Price": 681.5,
-      "Daily_RSI": 81.49,
-      "Weekly_RSI": 80.7,
-      "Monthly_RSI": 75.66
+      "Current_Price": 683.45,
+      "Daily_RSI": 72.9,
+      "Weekly_RSI": 80.91,
+      "Monthly_RSI": 75.81
     },
     {
       "Symbol": "THELEELA",
-      "Current_Price": 690.6,
-      "Daily_RSI": 57.42,
-      "Weekly_RSI": 72.8,
-      "Monthly_RSI": 81.08
+      "Current_Price": 750.25,
+      "Daily_RSI": 71.44,
+      "Weekly_RSI": 77.62,
+      "Monthly_RSI": 86.59
     },
     {
       "Symbol": "SKIPPER",
-      "Current_Price": 521.9,
-      "Daily_RSI": 54.78,
-      "Weekly_RSI": 51.57,
-      "Monthly_RSI": 57.7
+      "Current_Price": 505.25,
+      "Daily_RSI": 48.0,
+      "Weekly_RSI": 48.42,
+      "Monthly_RSI": 56.16
     },
     {
       "Symbol": "ASHOKA",
-      "Current_Price": 107.23,
-      "Daily_RSI": 46.01,
-      "Weekly_RSI": 42.81,
-      "Monthly_RSI": 41.42
+      "Current_Price": 106.78,
+      "Daily_RSI": 45.98,
+      "Weekly_RSI": 42.27,
+      "Monthly_RSI": 41.29
     },
     {
       "Symbol": "EQUITASBNK",
-      "Current_Price": 49.98,
-      "Daily_RSI": 26.58,
-      "Weekly_RSI": 31.48,
-      "Monthly_RSI": 39.73
+      "Current_Price": 49.44,
+      "Daily_RSI": 31.7,
+      "Weekly_RSI": 30.89,
+      "Monthly_RSI": 39.34
     },
     {
       "Symbol": "KWIL",
-      "Current_Price": 39.25,
-      "Daily_RSI": 45.65,
-      "Weekly_RSI": 53.42,
+      "Current_Price": 41.92,
+      "Daily_RSI": 57.73,
+      "Weekly_RSI": 57.16,
       "Monthly_RSI": null
     },
     {
       "Symbol": "ABFRL",
-      "Current_Price": 38.37,
-      "Daily_RSI": 43.04,
-      "Weekly_RSI": 27.8,
-      "Monthly_RSI": 27.92
+      "Current_Price": 36.33,
+      "Daily_RSI": 34.55,
+      "Weekly_RSI": 25.57,
+      "Monthly_RSI": 27.56
     },
     {
       "Symbol": "RATEGAIN",
-      "Current_Price": 610.2,
-      "Daily_RSI": 24.68,
-      "Weekly_RSI": 32.82,
-      "Monthly_RSI": 46.58
+      "Current_Price": 647.45,
+      "Daily_RSI": 40.71,
+      "Weekly_RSI": 37.91,
+      "Monthly_RSI": 48.46
     },
     {
       "Symbol": "KTKBANK",
-      "Current_Price": 321.45,
-      "Daily_RSI": 44.27,
-      "Weekly_RSI": 55.36,
-      "Monthly_RSI": 69.46
+      "Current_Price": 313.2,
+      "Daily_RSI": 39.71,
+      "Weekly_RSI": 52.38,
+      "Monthly_RSI": 66.55
     },
     {
       "Symbol": "SAFARI",
-      "Current_Price": 1527.5,
-      "Daily_RSI": 67.92,
-      "Weekly_RSI": 53.75,
-      "Monthly_RSI": 45.03
+      "Current_Price": 1588.3,
+      "Daily_RSI": 65.55,
+      "Weekly_RSI": 56.43,
+      "Monthly_RSI": 46.28
     },
     {
       "Symbol": "LLOYDSENGG",
-      "Current_Price": 83.47,
-      "Daily_RSI": 48.15,
-      "Weekly_RSI": 50.63,
-      "Monthly_RSI": 58.08
+      "Current_Price": 79.84,
+      "Daily_RSI": 40.73,
+      "Weekly_RSI": 47.43,
+      "Monthly_RSI": 56.52
     },
     {
       "Symbol": "PARAS",
-      "Current_Price": 1533.5,
-      "Daily_RSI": 74.96,
-      "Weekly_RSI": 67.01,
-      "Monthly_RSI": 68.71
+      "Current_Price": 1530.6,
+      "Daily_RSI": 69.96,
+      "Weekly_RSI": 66.86,
+      "Monthly_RSI": 68.65
     },
     {
       "Symbol": "WABAG",
-      "Current_Price": 1842.4,
-      "Daily_RSI": 47.06,
-      "Weekly_RSI": 48.93,
-      "Monthly_RSI": 59.98
+      "Current_Price": 1853.1,
+      "Daily_RSI": 48.33,
+      "Weekly_RSI": 49.78,
+      "Monthly_RSI": 60.48
     },
     {
       "Symbol": "ARVIND",
-      "Current_Price": 496.35,
-      "Daily_RSI": 41.33,
-      "Weekly_RSI": 49.1,
-      "Monthly_RSI": 60.15
+      "Current_Price": 521.85,
+      "Daily_RSI": 53.66,
+      "Weekly_RSI": 54.19,
+      "Monthly_RSI": 63.14
     },
     {
       "Symbol": "KRN",
-      "Current_Price": 1069.7,
-      "Daily_RSI": 53.12,
-      "Weekly_RSI": 44.86,
-      "Monthly_RSI": 51.96
+      "Current_Price": 1003.25,
+      "Daily_RSI": 44.98,
+      "Weekly_RSI": 42.38,
+      "Monthly_RSI": 50.39
     },
     {
       "Symbol": "DCBBANK",
-      "Current_Price": 210.65,
-      "Daily_RSI": 44.85,
-      "Weekly_RSI": 52.88,
-      "Monthly_RSI": 60.56
+      "Current_Price": 218.32,
+      "Daily_RSI": 50.45,
+      "Weekly_RSI": 56.33,
+      "Monthly_RSI": 63.19
     },
     {
       "Symbol": "AARTIPHARM",
-      "Current_Price": 1119.5,
-      "Daily_RSI": 75.21,
-      "Weekly_RSI": 72.63,
-      "Monthly_RSI": 67.83
+      "Current_Price": 1184.8,
+      "Daily_RSI": 75.35,
+      "Weekly_RSI": 74.72,
+      "Monthly_RSI": 69.16
     },
     {
       "Symbol": "PAISALO",
-      "Current_Price": 72.38,
-      "Daily_RSI": 37.45,
-      "Weekly_RSI": 52.63,
-      "Monthly_RSI": 64.72
+      "Current_Price": 73.62,
+      "Daily_RSI": 43.98,
+      "Weekly_RSI": 53.83,
+      "Monthly_RSI": 65.57
     },
     {
       "Symbol": "NAZARA",
-      "Current_Price": 388.35,
-      "Daily_RSI": 44.49,
-      "Weekly_RSI": 57.89,
-      "Monthly_RSI": 68.08
+      "Current_Price": 380.55,
+      "Daily_RSI": 41.98,
+      "Weekly_RSI": 55.7,
+      "Monthly_RSI": 66.38
     },
     {
       "Symbol": "UNIMECH",
-      "Current_Price": 1902.7,
-      "Daily_RSI": 58.42,
-      "Weekly_RSI": 66.33,
-      "Monthly_RSI": 70.47
+      "Current_Price": 1896.2,
+      "Daily_RSI": 54.96,
+      "Weekly_RSI": 66.48,
+      "Monthly_RSI": 70.65
     },
     {
       "Symbol": "HCC",
-      "Current_Price": 15.74,
-      "Daily_RSI": 35.53,
-      "Weekly_RSI": 35.3,
-      "Monthly_RSI": 40.98
+      "Current_Price": 15.02,
+      "Daily_RSI": 29.95,
+      "Weekly_RSI": 33.61,
+      "Monthly_RSI": 40.37
     },
     {
       "Symbol": "KMEW",
-      "Current_Price": 725.3,
-      "Daily_RSI": 60.55,
-      "Weekly_RSI": 72.93,
-      "Monthly_RSI": 89.34
+      "Current_Price": 708.05,
+      "Daily_RSI": 53.47,
+      "Weekly_RSI": 69.74,
+      "Monthly_RSI": 88.97
     },
     {
       "Symbol": "TI",
-      "Current_Price": 548.9,
-      "Daily_RSI": 57.58,
-      "Weekly_RSI": 57.9,
-      "Monthly_RSI": 61.99
+      "Current_Price": 557.0,
+      "Daily_RSI": 54.72,
+      "Weekly_RSI": 58.88,
+      "Monthly_RSI": 62.69
     },
     {
       "Symbol": "SHREEJISPG",
-      "Current_Price": 929.7,
-      "Daily_RSI": 70.68,
-      "Weekly_RSI": 80.86,
-      "Monthly_RSI": 89.23
+      "Current_Price": 923.45,
+      "Daily_RSI": 63.65,
+      "Weekly_RSI": 79.18,
+      "Monthly_RSI": 89.07
     },
     {
       "Symbol": "TIMEX",
-      "Current_Price": 768.75,
-      "Daily_RSI": 59.38,
-      "Weekly_RSI": 66.06,
+      "Current_Price": 758.65,
+      "Daily_RSI": 54.12,
+      "Weekly_RSI": 63.8,
       "Monthly_RSI": null
     },
     {
       "Symbol": "NEWGEN",
-      "Current_Price": 410.75,
-      "Daily_RSI": 33.4,
-      "Weekly_RSI": 37.17,
-      "Monthly_RSI": 39.17
+      "Current_Price": 415.2,
+      "Daily_RSI": 41.6,
+      "Weekly_RSI": 38.09,
+      "Monthly_RSI": 39.31
     },
     {
       "Symbol": "POWERMECH",
-      "Current_Price": 2527.2,
-      "Daily_RSI": 68.03,
-      "Weekly_RSI": 53.77,
-      "Monthly_RSI": 51.58
+      "Current_Price": 2459.4,
+      "Daily_RSI": 54.98,
+      "Weekly_RSI": 51.8,
+      "Monthly_RSI": 50.95
     },
     {
       "Symbol": "KRBL",
-      "Current_Price": 414.45,
-      "Daily_RSI": 54.5,
-      "Weekly_RSI": 56.14,
-      "Monthly_RSI": 56.61
+      "Current_Price": 394.75,
+      "Daily_RSI": 42.73,
+      "Weekly_RSI": 52.47,
+      "Monthly_RSI": 54.96
     },
     {
       "Symbol": "WELENT",
-      "Current_Price": 679.75,
-      "Daily_RSI": 46.39,
-      "Weekly_RSI": 53.38,
-      "Monthly_RSI": 59.98
+      "Current_Price": 676.15,
+      "Daily_RSI": 45.2,
+      "Weekly_RSI": 53.24,
+      "Monthly_RSI": 59.89
     },
     {
       "Symbol": "AXISCADES",
-      "Current_Price": 1899.9,
-      "Daily_RSI": 50.15,
-      "Weekly_RSI": 53.33,
-      "Monthly_RSI": 60.59
+      "Current_Price": 1879.0,
+      "Daily_RSI": 48.83,
+      "Weekly_RSI": 52.75,
+      "Monthly_RSI": 60.29
     },
     {
       "Symbol": "HAPPYFORGE",
-      "Current_Price": 1911.7,
-      "Daily_RSI": 55.31,
-      "Weekly_RSI": 55.87,
-      "Monthly_RSI": 62.53
+      "Current_Price": 1862.6,
+      "Daily_RSI": 49.26,
+      "Weekly_RSI": 53.36,
+      "Monthly_RSI": 61.57
     },
     {
       "Symbol": "JSLL",
-      "Current_Price": 350.5,
-      "Daily_RSI": 53.14,
-      "Weekly_RSI": 34.29,
-      "Monthly_RSI": 37.47
+      "Current_Price": 312.95,
+      "Daily_RSI": 40.21,
+      "Weekly_RSI": 30.57,
+      "Monthly_RSI": 36.16
     },
     {
       "Symbol": "RAIN",
-      "Current_Price": 157.18,
-      "Daily_RSI": 33.5,
-      "Weekly_RSI": 37.94,
-      "Monthly_RSI": 48.9
+      "Current_Price": 159.7,
+      "Daily_RSI": 38.59,
+      "Weekly_RSI": 39.48,
+      "Monthly_RSI": 49.45
     },
     {
       "Symbol": "AMAGI",
-      "Current_Price": 566.45,
-      "Daily_RSI": 49.49,
-      "Weekly_RSI": 55.32,
+      "Current_Price": 556.15,
+      "Daily_RSI": 44.44,
+      "Weekly_RSI": 53.18,
       "Monthly_RSI": null
     },
     {
       "Symbol": "MARKSANS",
-      "Current_Price": 282.0,
-      "Daily_RSI": 42.03,
-      "Weekly_RSI": 49.46,
-      "Monthly_RSI": 58.59
+      "Current_Price": 289.25,
+      "Daily_RSI": 49.55,
+      "Weekly_RSI": 51.12,
+      "Monthly_RSI": 59.31
     },
     {
       "Symbol": "BALUFORGE",
-      "Current_Price": 519.1,
-      "Daily_RSI": 52.31,
-      "Weekly_RSI": 51.8,
-      "Monthly_RSI": 49.97
+      "Current_Price": 513.4,
+      "Daily_RSI": 50.08,
+      "Weekly_RSI": 51.42,
+      "Monthly_RSI": 49.85
     },
     {
       "Symbol": "ASTRAMICRO",
-      "Current_Price": 1727.5,
-      "Daily_RSI": 57.12,
-      "Weekly_RSI": 60.14,
-      "Monthly_RSI": 67.65
+      "Current_Price": 1784.4,
+      "Daily_RSI": 60.5,
+      "Weekly_RSI": 63.35,
+      "Monthly_RSI": 69.25
     },
     {
       "Symbol": "YATHARTH",
-      "Current_Price": 1145.4,
-      "Daily_RSI": 68.72,
-      "Weekly_RSI": 66.58,
-      "Monthly_RSI": 69.26
+      "Current_Price": 1098.2,
+      "Daily_RSI": 55.6,
+      "Weekly_RSI": 60.6,
+      "Monthly_RSI": 67.05
     },
     {
       "Symbol": "SANDUMA",
-      "Current_Price": 160.69,
-      "Daily_RSI": 39.06,
-      "Weekly_RSI": 37.74,
-      "Monthly_RSI": 46.17
+      "Current_Price": 159.19,
+      "Daily_RSI": 38.63,
+      "Weekly_RSI": 37.42,
+      "Monthly_RSI": 45.96
     },
     {
       "Symbol": "DYNAMATECH",
-      "Current_Price": 14707.0,
-      "Daily_RSI": 67.94,
-      "Weekly_RSI": 66.74,
-      "Monthly_RSI": 69.5
+      "Current_Price": 14284.0,
+      "Daily_RSI": 58.91,
+      "Weekly_RSI": 64.21,
+      "Monthly_RSI": 67.93
     },
     {
       "Symbol": "SHAILY",
-      "Current_Price": 3442.3,
-      "Daily_RSI": 62.67,
-      "Weekly_RSI": 65.07,
-      "Monthly_RSI": 72.43
+      "Current_Price": 3525.8,
+      "Daily_RSI": 63.63,
+      "Weekly_RSI": 67.0,
+      "Monthly_RSI": 73.23
     },
     {
       "Symbol": "VIKRAMSOLR",
-      "Current_Price": 147.08,
-      "Daily_RSI": 59.71,
-      "Weekly_RSI": 41.0,
-      "Monthly_RSI": 26.92
+      "Current_Price": 159.01,
+      "Daily_RSI": 63.17,
+      "Weekly_RSI": 48.07,
+      "Monthly_RSI": 31.79
     },
     {
       "Symbol": "SJS",
-      "Current_Price": 2078.7,
-      "Daily_RSI": 47.76,
-      "Weekly_RSI": 48.31,
-      "Monthly_RSI": 62.31
+      "Current_Price": 2134.6,
+      "Daily_RSI": 53.79,
+      "Weekly_RSI": 51.02,
+      "Monthly_RSI": 64.7
     },
     {
       "Symbol": "SENCO",
-      "Current_Price": 299.0,
-      "Daily_RSI": 41.19,
-      "Weekly_RSI": 42.08,
-      "Monthly_RSI": 45.41
+      "Current_Price": 292.25,
+      "Daily_RSI": 37.1,
+      "Weekly_RSI": 40.88,
+      "Monthly_RSI": 44.82
     },
     {
       "Symbol": "EMIL",
-      "Current_Price": 136.73,
-      "Daily_RSI": 40.49,
-      "Weekly_RSI": 42.57,
-      "Monthly_RSI": 49.19
+      "Current_Price": 133.46,
+      "Daily_RSI": 38.73,
+      "Weekly_RSI": 41.65,
+      "Monthly_RSI": 48.69
     },
     {
       "Symbol": "PRAJIND",
-      "Current_Price": 256.29,
-      "Daily_RSI": 52.02,
-      "Weekly_RSI": 37.18,
-      "Monthly_RSI": 38.56
+      "Current_Price": 249.29,
+      "Daily_RSI": 46.99,
+      "Weekly_RSI": 35.32,
+      "Monthly_RSI": 37.61
     },
     {
       "Symbol": "SENORES",
-      "Current_Price": 1195.9,
-      "Daily_RSI": 53.34,
-      "Weekly_RSI": 48.19,
-      "Monthly_RSI": 64.84
+      "Current_Price": 1183.1,
+      "Daily_RSI": 51.02,
+      "Weekly_RSI": 47.21,
+      "Monthly_RSI": 64.31
     },
     {
       "Symbol": "BORORENEW",
-      "Current_Price": 401.55,
-      "Daily_RSI": 52.33,
-      "Weekly_RSI": 39.17,
-      "Monthly_RSI": 43.27
+      "Current_Price": 406.5,
+      "Daily_RSI": 53.85,
+      "Weekly_RSI": 40.18,
+      "Monthly_RSI": 43.65
     },
     {
       "Symbol": "BLUESTONE",
-      "Current_Price": 679.95,
-      "Daily_RSI": 45.42,
-      "Weekly_RSI": 47.24,
-      "Monthly_RSI": 55.46
+      "Current_Price": 706.7,
+      "Daily_RSI": 51.07,
+      "Weekly_RSI": 50.65,
+      "Monthly_RSI": 57.99
     },
     {
       "Symbol": "SONATSOFTW",
-      "Current_Price": 221.98,
-      "Daily_RSI": 36.49,
-      "Weekly_RSI": 39.08,
-      "Monthly_RSI": 36.81
+      "Current_Price": 225.59,
+      "Daily_RSI": 43.91,
+      "Weekly_RSI": 40.25,
+      "Monthly_RSI": 37.11
     },
     {
       "Symbol": "STAR",
-      "Current_Price": 988.8,
-      "Daily_RSI": 47.52,
-      "Weekly_RSI": 45.29,
-      "Monthly_RSI": 53.14
+      "Current_Price": 969.7,
+      "Daily_RSI": 43.59,
+      "Weekly_RSI": 42.79,
+      "Monthly_RSI": 51.74
     },
     {
       "Symbol": "JAMNAAUTO",
-      "Current_Price": 126.91,
-      "Daily_RSI": 44.24,
-      "Weekly_RSI": 49.13,
-      "Monthly_RSI": 55.17
+      "Current_Price": 122.99,
+      "Daily_RSI": 41.21,
+      "Weekly_RSI": 47.09,
+      "Monthly_RSI": 53.33
     },
     {
       "Symbol": "ASHAPURMIN",
-      "Current_Price": 412.1,
-      "Daily_RSI": 43.66,
-      "Weekly_RSI": 32.03,
-      "Monthly_RSI": 45.41
+      "Current_Price": 401.7,
+      "Daily_RSI": 40.96,
+      "Weekly_RSI": 30.74,
+      "Monthly_RSI": 44.91
     },
     {
       "Symbol": "TVSSCS",
-      "Current_Price": 123.45,
-      "Daily_RSI": 47.05,
-      "Weekly_RSI": 49.53,
-      "Monthly_RSI": 46.54
+      "Current_Price": 123.68,
+      "Daily_RSI": 48.33,
+      "Weekly_RSI": 49.61,
+      "Monthly_RSI": 46.57
     },
     {
       "Symbol": "BANCOINDIA",
-      "Current_Price": 702.7,
-      "Daily_RSI": 63.09,
-      "Weekly_RSI": 60.57,
-      "Monthly_RSI": 60.84
+      "Current_Price": 798.1,
+      "Daily_RSI": 79.2,
+      "Weekly_RSI": 68.77,
+      "Monthly_RSI": 64.75
     },
     {
       "Symbol": "VIYASH",
-      "Current_Price": 230.7,
-      "Daily_RSI": 48.98,
-      "Weekly_RSI": 47.18,
-      "Monthly_RSI": 55.13
+      "Current_Price": 233.65,
+      "Daily_RSI": 51.52,
+      "Weekly_RSI": 48.56,
+      "Monthly_RSI": 55.82
     },
     {
       "Symbol": "INDGN",
-      "Current_Price": 681.85,
-      "Daily_RSI": 68.34,
-      "Weekly_RSI": 71.01,
-      "Monthly_RSI": 64.64
+      "Current_Price": 696.65,
+      "Daily_RSI": 66.35,
+      "Weekly_RSI": 72.36,
+      "Monthly_RSI": 65.5
     },
     {
       "Symbol": "CSBBANK",
-      "Current_Price": 297.8,
-      "Daily_RSI": 44.18,
-      "Weekly_RSI": 40.17,
-      "Monthly_RSI": 41.69
+      "Current_Price": 286.35,
+      "Daily_RSI": 37.44,
+      "Weekly_RSI": 38.43,
+      "Monthly_RSI": 40.69
     },
     {
       "Symbol": "MBAPL",
-      "Current_Price": 194.94,
-      "Daily_RSI": 57.12,
-      "Weekly_RSI": 73.42,
-      "Monthly_RSI": 90.2
+      "Current_Price": 193.38,
+      "Daily_RSI": 54.71,
+      "Weekly_RSI": 71.69,
+      "Monthly_RSI": 90.05
     },
     {
       "Symbol": "VESUVIUS",
-      "Current_Price": 359.0,
-      "Daily_RSI": 42.64,
-      "Weekly_RSI": 33.39,
-      "Monthly_RSI": 40.75
+      "Current_Price": 364.3,
+      "Daily_RSI": 46.11,
+      "Weekly_RSI": 35.44,
+      "Monthly_RSI": 41.25
     },
     {
       "Symbol": "ENTERO",
-      "Current_Price": 1768.6,
-      "Daily_RSI": 45.23,
-      "Weekly_RSI": 57.14,
-      "Monthly_RSI": 64.76
+      "Current_Price": 1768.7,
+      "Daily_RSI": 46.35,
+      "Weekly_RSI": 57.35,
+      "Monthly_RSI": 64.97
     },
     {
       "Symbol": "JSFB",
-      "Current_Price": 402.8,
-      "Daily_RSI": 39.61,
-      "Weekly_RSI": 39.95,
-      "Monthly_RSI": 45.39
+      "Current_Price": 392.15,
+      "Daily_RSI": 37.09,
+      "Weekly_RSI": 38.64,
+      "Monthly_RSI": 44.67
     },
     {
       "Symbol": "TMB",
-      "Current_Price": 781.3,
-      "Daily_RSI": 29.56,
-      "Weekly_RSI": 45.65,
-      "Monthly_RSI": 60.69
+      "Current_Price": 737.15,
+      "Daily_RSI": 27.34,
+      "Weekly_RSI": 40.86,
+      "Monthly_RSI": 57.21
     },
     {
       "Symbol": "GRWRHITECH",
-      "Current_Price": 7504.5,
-      "Daily_RSI": 50.01,
-      "Weekly_RSI": 63.08,
-      "Monthly_RSI": 70.45
+      "Current_Price": 7174.5,
+      "Daily_RSI": 43.8,
+      "Weekly_RSI": 56.68,
+      "Monthly_RSI": 67.34
     },
     {
       "Symbol": "CMSINFO",
-      "Current_Price": 213.52,
-      "Daily_RSI": 52.97,
-      "Weekly_RSI": 37.74,
-      "Monthly_RSI": 31.42
+      "Current_Price": 207.81,
+      "Daily_RSI": 45.34,
+      "Weekly_RSI": 35.66,
+      "Monthly_RSI": 29.99
     },
     {
       "Symbol": "LLOYDSENT",
-      "Current_Price": 60.12,
-      "Daily_RSI": 38.5,
-      "Weekly_RSI": 40.46,
-      "Monthly_RSI": 48.6
+      "Current_Price": 57.94,
+      "Daily_RSI": 34.93,
+      "Weekly_RSI": 38.75,
+      "Monthly_RSI": 47.61
     },
     {
       "Symbol": "SAREGAMA",
-      "Current_Price": 615.65,
-      "Daily_RSI": 52.54,
-      "Weekly_RSI": 66.95,
-      "Monthly_RSI": 66.29
+      "Current_Price": 576.85,
+      "Daily_RSI": 42.6,
+      "Weekly_RSI": 58.58,
+      "Monthly_RSI": 62.04
     },
     {
       "Symbol": "GNFC",
-      "Current_Price": 443.2,
-      "Daily_RSI": 31.94,
-      "Weekly_RSI": 37.5,
-      "Monthly_RSI": 44.9
+      "Current_Price": 438.85,
+      "Daily_RSI": 31.19,
+      "Weekly_RSI": 36.63,
+      "Monthly_RSI": 44.43
     },
     {
       "Symbol": "RBA",
-      "Current_Price": 90.36,
-      "Daily_RSI": 51.23,
-      "Weekly_RSI": 57.55,
-      "Monthly_RSI": 54.84
+      "Current_Price": 95.45,
+      "Daily_RSI": 58.52,
+      "Weekly_RSI": 62.87,
+      "Monthly_RSI": 57.01
     },
     {
       "Symbol": "FEDFINA",
-      "Current_Price": 128.25,
-      "Daily_RSI": 27.78,
-      "Weekly_RSI": 37.58,
-      "Monthly_RSI": 46.26
+      "Current_Price": 127.45,
+      "Daily_RSI": 30.7,
+      "Weekly_RSI": 37.52,
+      "Monthly_RSI": 46.21
     },
     {
       "Symbol": "IXIGO",
-      "Current_Price": 156.73,
-      "Daily_RSI": 43.3,
-      "Weekly_RSI": 44.99,
-      "Monthly_RSI": 43.53
+      "Current_Price": 156.12,
+      "Daily_RSI": 43.9,
+      "Weekly_RSI": 44.77,
+      "Monthly_RSI": 43.41
     },
     {
       "Symbol": "MIDHANI",
-      "Current_Price": 389.8,
-      "Daily_RSI": 50.44,
-      "Weekly_RSI": 48.22,
-      "Monthly_RSI": 52.06
+      "Current_Price": 390.9,
+      "Daily_RSI": 50.46,
+      "Weekly_RSI": 48.48,
+      "Monthly_RSI": 52.17
     },
     {
       "Symbol": "MSTCLTD",
-      "Current_Price": 646.2,
-      "Daily_RSI": 48.38,
-      "Weekly_RSI": 51.55,
-      "Monthly_RSI": 54.41
+      "Current_Price": 626.55,
+      "Daily_RSI": 44.37,
+      "Weekly_RSI": 50.13,
+      "Monthly_RSI": 53.59
     },
     {
       "Symbol": "HAPPSTMNDS",
-      "Current_Price": 300.35,
-      "Daily_RSI": 49.75,
-      "Weekly_RSI": 40.46,
-      "Monthly_RSI": 30.0
+      "Current_Price": 298.7,
+      "Daily_RSI": 48.33,
+      "Weekly_RSI": 40.34,
+      "Monthly_RSI": 29.89
     },
     {
       "Symbol": "TIPSMUSIC",
-      "Current_Price": 812.85,
-      "Daily_RSI": 60.31,
-      "Weekly_RSI": 66.02,
-      "Monthly_RSI": 67.6
+      "Current_Price": 765.5,
+      "Daily_RSI": 45.79,
+      "Weekly_RSI": 58.75,
+      "Monthly_RSI": 65.2
     },
     {
       "Symbol": "NORTHARC",
-      "Current_Price": 251.8,
-      "Daily_RSI": 34.16,
-      "Weekly_RSI": 41.25,
-      "Monthly_RSI": 48.95
+      "Current_Price": 243.0,
+      "Daily_RSI": 30.44,
+      "Weekly_RSI": 39.02,
+      "Monthly_RSI": 47.47
     },
     {
       "Symbol": "SEDEMAC",
-      "Current_Price": 3344.4,
-      "Daily_RSI": 57.16,
-      "Weekly_RSI": 65.45,
+      "Current_Price": 3405.4,
+      "Daily_RSI": 58.31,
+      "Weekly_RSI": 66.72,
       "Monthly_RSI": null
     },
     {
       "Symbol": "CAPILLARY",
-      "Current_Price": 504.8,
-      "Daily_RSI": 44.98,
-      "Weekly_RSI": 47.06,
+      "Current_Price": 505.95,
+      "Daily_RSI": 46.0,
+      "Weekly_RSI": 46.54,
       "Monthly_RSI": null
     },
     {
       "Symbol": "METROPOLIS",
-      "Current_Price": 620.3,
-      "Daily_RSI": 70.22,
-      "Weekly_RSI": 64.37,
-      "Monthly_RSI": 64.37
+      "Current_Price": 605.55,
+      "Daily_RSI": 57.14,
+      "Weekly_RSI": 61.01,
+      "Monthly_RSI": 63.42
     },
     {
       "Symbol": "JAYNECOIND",
-      "Current_Price": 94.51,
-      "Daily_RSI": 61.44,
-      "Weekly_RSI": 54.56,
-      "Monthly_RSI": 60.31
+      "Current_Price": 95.59,
+      "Daily_RSI": 59.02,
+      "Weekly_RSI": 55.24,
+      "Monthly_RSI": 60.55
     },
     {
       "Symbol": "SUDARSCHEM",
-      "Current_Price": 1108.7,
-      "Daily_RSI": 48.83,
-      "Weekly_RSI": 52.05,
-      "Monthly_RSI": 54.45
+      "Current_Price": 1103.9,
+      "Daily_RSI": 47.06,
+      "Weekly_RSI": 50.91,
+      "Monthly_RSI": 53.95
     },
     {
       "Symbol": "ARVINDFASN",
-      "Current_Price": 358.0,
-      "Daily_RSI": 48.38,
-      "Weekly_RSI": 37.51,
-      "Monthly_RSI": 39.79
+      "Current_Price": 344.4,
+      "Daily_RSI": 40.83,
+      "Weekly_RSI": 33.91,
+      "Monthly_RSI": 37.73
     },
     {
       "Symbol": "JUBLPHARMA",
-      "Current_Price": 952.1,
-      "Daily_RSI": 51.55,
-      "Weekly_RSI": 49.93,
-      "Monthly_RSI": 51.72
+      "Current_Price": 1113.15,
+      "Daily_RSI": 76.6,
+      "Weekly_RSI": 66.38,
+      "Monthly_RSI": 59.22
     },
     {
       "Symbol": "SHILCTECH",
-      "Current_Price": 3258.6,
-      "Daily_RSI": 43.44,
-      "Weekly_RSI": 35.55,
+      "Current_Price": 3336.6,
+      "Daily_RSI": 48.21,
+      "Weekly_RSI": 38.07,
       "Monthly_RSI": null
     },
     {
       "Symbol": "PNCINFRA",
-      "Current_Price": 114.88,
-      "Daily_RSI": 28.22,
-      "Weekly_RSI": 27.17,
-      "Monthly_RSI": 32.12
+      "Current_Price": 120.88,
+      "Daily_RSI": 43.78,
+      "Weekly_RSI": 30.94,
+      "Monthly_RSI": 32.69
     },
     {
       "Symbol": "CENTUM",
-      "Current_Price": 4184.8,
-      "Daily_RSI": 50.7,
-      "Weekly_RSI": 55.61,
-      "Monthly_RSI": 65.79
+      "Current_Price": 4316.1,
+      "Daily_RSI": 52.46,
+      "Weekly_RSI": 58.14,
+      "Monthly_RSI": 67.06
     },
     {
       "Symbol": "TEXRAIL",
-      "Current_Price": 119.4,
-      "Daily_RSI": 56.35,
-      "Weekly_RSI": 55.11,
-      "Monthly_RSI": 48.27
+      "Current_Price": 120.74,
+      "Daily_RSI": 57.2,
+      "Weekly_RSI": 55.98,
+      "Monthly_RSI": 48.6
     },
     {
       "Symbol": "EPL",
-      "Current_Price": 231.76,
-      "Daily_RSI": 49.08,
-      "Weekly_RSI": 50.52,
-      "Monthly_RSI": 53.34
+      "Current_Price": 221.1,
+      "Daily_RSI": 40.2,
+      "Weekly_RSI": 43.88,
+      "Monthly_RSI": 50.6
     },
     {
       "Symbol": "THOMASCOOK",
-      "Current_Price": 132.81,
-      "Daily_RSI": 63.54,
-      "Weekly_RSI": 65.97,
+      "Current_Price": 133.04,
+      "Daily_RSI": 60.33,
+      "Weekly_RSI": 65.98,
       "Monthly_RSI": 51.84
     },
     {
       "Symbol": "LUMAXTECH",
-      "Current_Price": 2339.3,
-      "Daily_RSI": 55.52,
-      "Weekly_RSI": 65.73,
-      "Monthly_RSI": 71.2
+      "Current_Price": 2399.6,
+      "Daily_RSI": 58.98,
+      "Weekly_RSI": 67.35,
+      "Monthly_RSI": 73.16
     },
     {
       "Symbol": "FIEMIND",
-      "Current_Price": 2044.6,
-      "Daily_RSI": 53.52,
-      "Weekly_RSI": 49.87,
-      "Monthly_RSI": 55.57
+      "Current_Price": 2107.2,
+      "Daily_RSI": 58.03,
+      "Weekly_RSI": 52.47,
+      "Monthly_RSI": 57.39
     },
     {
       "Symbol": "MEDPLUS",
-      "Current_Price": 603.8,
-      "Daily_RSI": 45.56,
-      "Weekly_RSI": 32.28,
-      "Monthly_RSI": 37.14
+      "Current_Price": 655.7,
+      "Daily_RSI": 70.72,
+      "Weekly_RSI": 45.18,
+      "Monthly_RSI": 41.77
     },
     {
       "Symbol": "RELIGARE",
-      "Current_Price": 220.35,
-      "Daily_RSI": 43.19,
-      "Weekly_RSI": 43.75,
-      "Monthly_RSI": 47.63
+      "Current_Price": 219.75,
+      "Daily_RSI": 44.81,
+      "Weekly_RSI": 42.84,
+      "Monthly_RSI": 47.19
     },
     {
       "Symbol": "BALAMINES",
-      "Current_Price": 1904.9,
-      "Daily_RSI": 52.31,
-      "Weekly_RSI": 49.66,
-      "Monthly_RSI": 53.19
+      "Current_Price": 1819.4,
+      "Daily_RSI": 43.46,
+      "Weekly_RSI": 46.43,
+      "Monthly_RSI": 51.34
     },
     {
       "Symbol": "SUDEEPPHRM",
-      "Current_Price": 1479.0,
-      "Daily_RSI": 80.0,
-      "Weekly_RSI": 72.4,
+      "Current_Price": 1524.5,
+      "Daily_RSI": 69.26,
+      "Weekly_RSI": 74.09,
       "Monthly_RSI": null
     },
     {
       "Symbol": "WESTLIFE",
-      "Current_Price": 619.4,
-      "Daily_RSI": 47.49,
-      "Weekly_RSI": 58.72,
-      "Monthly_RSI": 50.99
+      "Current_Price": 630.85,
+      "Daily_RSI": 50.71,
+      "Weekly_RSI": 59.49,
+      "Monthly_RSI": 51.58
     },
     {
       "Symbol": "PGHL",
-      "Current_Price": 5791.5,
-      "Daily_RSI": 58.14,
-      "Weekly_RSI": 53.69,
-      "Monthly_RSI": 55.34
+      "Current_Price": 5790.5,
+      "Daily_RSI": 56.84,
+      "Weekly_RSI": 53.76,
+      "Monthly_RSI": 55.38
     },
     {
       "Symbol": "AURIONPRO",
-      "Current_Price": 554.85,
-      "Daily_RSI": 42.13,
-      "Weekly_RSI": 33.4,
-      "Monthly_RSI": 35.11
+      "Current_Price": 659.0,
+      "Daily_RSI": 63.64,
+      "Weekly_RSI": 47.7,
+      "Monthly_RSI": 40.01
     },
     {
       "Symbol": "GENUSPOWER",
-      "Current_Price": 248.15,
-      "Daily_RSI": 32.01,
-      "Weekly_RSI": 37.28,
-      "Monthly_RSI": 44.34
+      "Current_Price": 252.0,
+      "Daily_RSI": 40.77,
+      "Weekly_RSI": 39.3,
+      "Monthly_RSI": 45.02
     },
     {
       "Symbol": "SHAKTIPUMP",
-      "Current_Price": 376.3,
-      "Daily_RSI": 51.69,
-      "Weekly_RSI": 35.27,
-      "Monthly_RSI": 39.46
+      "Current_Price": 355.0,
+      "Daily_RSI": 42.28,
+      "Weekly_RSI": 32.67,
+      "Monthly_RSI": 37.97
     },
     {
       "Symbol": "KSCL",
-      "Current_Price": 725.25,
-      "Daily_RSI": 56.22,
-      "Weekly_RSI": 46.29,
-      "Monthly_RSI": 43.01
+      "Current_Price": 716.3,
+      "Daily_RSI": 51.73,
+      "Weekly_RSI": 45.29,
+      "Monthly_RSI": 42.39
     },
     {
       "Symbol": "LOTUSDEV",
-      "Current_Price": 234.98,
-      "Daily_RSI": 54.97,
-      "Weekly_RSI": 60.28,
-      "Monthly_RSI": 61.83
+      "Current_Price": 235.33,
+      "Daily_RSI": 55.04,
+      "Weekly_RSI": 60.79,
+      "Monthly_RSI": 62.25
     },
     {
       "Symbol": "VGUARD",
-      "Current_Price": 304.3,
-      "Daily_RSI": 56.56,
-      "Weekly_RSI": 49.35,
-      "Monthly_RSI": 45.48
+      "Current_Price": 295.4,
+      "Daily_RSI": 47.29,
+      "Weekly_RSI": 45.77,
+      "Monthly_RSI": 44.09
     },
     {
       "Symbol": "GPPL",
-      "Current_Price": 168.07,
-      "Daily_RSI": 47.28,
-      "Weekly_RSI": 56.84,
-      "Monthly_RSI": 56.37
+      "Current_Price": 169.35,
+      "Daily_RSI": 49.43,
+      "Weekly_RSI": 57.78,
+      "Monthly_RSI": 56.84
     },
     {
       "Symbol": "PRECWIRE",
-      "Current_Price": 416.75,
-      "Daily_RSI": 55.98,
-      "Weekly_RSI": 51.05,
-      "Monthly_RSI": 63.06
+      "Current_Price": 392.9,
+      "Daily_RSI": 46.81,
+      "Weekly_RSI": 46.82,
+      "Monthly_RSI": 61.04
     },
     {
       "Symbol": "BAJAJCON",
-      "Current_Price": 374.2,
-      "Daily_RSI": 34.78,
-      "Weekly_RSI": 38.35,
-      "Monthly_RSI": 52.23
+      "Current_Price": 367.0,
+      "Daily_RSI": 37.23,
+      "Weekly_RSI": 37.6,
+      "Monthly_RSI": 51.6
     },
     {
       "Symbol": "CELLO",
-      "Current_Price": 364.35,
-      "Daily_RSI": 47.81,
-      "Weekly_RSI": 48.21,
-      "Monthly_RSI": 34.57
+      "Current_Price": 351.75,
+      "Daily_RSI": 40.11,
+      "Weekly_RSI": 45.36,
+      "Monthly_RSI": 33.68
     },
     {
       "Symbol": "WEBELSOLAR",
-      "Current_Price": 68.66,
-      "Daily_RSI": 55.31,
-      "Weekly_RSI": 42.52,
-      "Monthly_RSI": 44.46
-    },
-    {
-      "Symbol": "KIRLPNU",
-      "Current_Price": 655.3,
-      "Daily_RSI": 58.83,
-      "Weekly_RSI": 47.35,
-      "Monthly_RSI": 51.7
-    },
-    {
-      "Symbol": "AKUMS",
-      "Current_Price": 850.9,
-      "Daily_RSI": 72.82,
-      "Weekly_RSI": 66.18,
-      "Monthly_RSI": 65.97
-    },
-    {
-      "Symbol": "GMRP&UI",
-      "Current_Price": 86.37,
-      "Daily_RSI": 35.0,
-      "Weekly_RSI": 35.34,
+      "Current_Price": 72.28,
+      "Daily_RSI": 57.1,
+      "Weekly_RSI": 45.93,
       "Monthly_RSI": 45.69
     },
     {
+      "Symbol": "KIRLPNU",
+      "Current_Price": 678.75,
+      "Daily_RSI": 62.87,
+      "Weekly_RSI": 50.13,
+      "Monthly_RSI": 52.8
+    },
+    {
+      "Symbol": "AKUMS",
+      "Current_Price": 900.5,
+      "Daily_RSI": 75.71,
+      "Weekly_RSI": 69.53,
+      "Monthly_RSI": 68.27
+    },
+    {
+      "Symbol": "GMRP&UI",
+      "Current_Price": 88.82,
+      "Daily_RSI": 44.73,
+      "Weekly_RSI": 39.48,
+      "Monthly_RSI": 46.59
+    },
+    {
       "Symbol": "SUBROS",
-      "Current_Price": 635.45,
-      "Daily_RSI": 49.08,
-      "Weekly_RSI": 39.97,
-      "Monthly_RSI": 46.14
+      "Current_Price": 645.85,
+      "Daily_RSI": 51.69,
+      "Weekly_RSI": 41.96,
+      "Monthly_RSI": 46.6
     },
     {
       "Symbol": "ABLBL",
-      "Current_Price": 78.25,
-      "Daily_RSI": 53.07,
-      "Weekly_RSI": 40.16,
-      "Monthly_RSI": 25.3
+      "Current_Price": 77.82,
+      "Daily_RSI": 50.17,
+      "Weekly_RSI": 39.11,
+      "Monthly_RSI": 24.98
     },
     {
       "Symbol": "SAPPHIRE",
-      "Current_Price": 203.77,
-      "Daily_RSI": 49.08,
-      "Weekly_RSI": 48.5,
-      "Monthly_RSI": 43.33
+      "Current_Price": 211.82,
+      "Daily_RSI": 56.95,
+      "Weekly_RSI": 51.97,
+      "Monthly_RSI": 44.6
     },
     {
       "Symbol": "BLUEJET",
-      "Current_Price": 522.5,
-      "Daily_RSI": 50.37,
-      "Weekly_RSI": 48.48,
-      "Monthly_RSI": 49.05
+      "Current_Price": 498.55,
+      "Daily_RSI": 43.52,
+      "Weekly_RSI": 45.04,
+      "Monthly_RSI": 47.47
     },
     {
       "Symbol": "SUNTECK",
-      "Current_Price": 332.65,
-      "Daily_RSI": 72.57,
-      "Weekly_RSI": 60.63,
-      "Monthly_RSI": 46.46
+      "Current_Price": 330.7,
+      "Daily_RSI": 62.61,
+      "Weekly_RSI": 58.83,
+      "Monthly_RSI": 45.94
     },
     {
       "Symbol": "CHALET",
-      "Current_Price": 886.85,
-      "Daily_RSI": 64.28,
-      "Weekly_RSI": 57.91,
-      "Monthly_RSI": 55.75
+      "Current_Price": 877.8,
+      "Daily_RSI": 57.95,
+      "Weekly_RSI": 56.89,
+      "Monthly_RSI": 55.41
     },
     {
       "Symbol": "SHARDACROP",
-      "Current_Price": 679.45,
-      "Daily_RSI": 47.37,
-      "Weekly_RSI": 39.3,
-      "Monthly_RSI": 46.52
+      "Current_Price": 668.1,
+      "Daily_RSI": 44.36,
+      "Weekly_RSI": 38.39,
+      "Monthly_RSI": 46.1
     },
     {
       "Symbol": "BLACKBUCK",
-      "Current_Price": 500.95,
-      "Daily_RSI": 31.13,
-      "Weekly_RSI": 39.49,
-      "Monthly_RSI": 44.92
+      "Current_Price": 515.2,
+      "Daily_RSI": 42.83,
+      "Weekly_RSI": 42.29,
+      "Monthly_RSI": 46.64
     },
     {
       "Symbol": "BECTORFOOD",
-      "Current_Price": 223.52,
-      "Daily_RSI": 56.8,
-      "Weekly_RSI": 54.52,
-      "Monthly_RSI": 49.84
+      "Current_Price": 218.56,
+      "Daily_RSI": 49.52,
+      "Weekly_RSI": 52.73,
+      "Monthly_RSI": 49.06
     },
     {
       "Symbol": "IONEXCHANG",
-      "Current_Price": 259.55,
-      "Daily_RSI": 24.3,
-      "Weekly_RSI": 28.78,
-      "Monthly_RSI": 36.96
+      "Current_Price": 251.65,
+      "Daily_RSI": 24.43,
+      "Weekly_RSI": 27.95,
+      "Monthly_RSI": 36.52
     },
     {
       "Symbol": "SURYAROSNI",
-      "Current_Price": 205.56,
-      "Daily_RSI": 44.1,
-      "Weekly_RSI": 41.69,
-      "Monthly_RSI": 43.9
+      "Current_Price": 201.75,
+      "Daily_RSI": 40.24,
+      "Weekly_RSI": 39.93,
+      "Monthly_RSI": 43.31
     },
     {
       "Symbol": "SUVEN",
-      "Current_Price": 295.4,
-      "Daily_RSI": 56.37,
-      "Weekly_RSI": 52.22,
-      "Monthly_RSI": 59.22
+      "Current_Price": 292.1,
+      "Daily_RSI": 54.09,
+      "Weekly_RSI": 51.33,
+      "Monthly_RSI": 58.87
     },
     {
       "Symbol": "SIGMAADV",
-      "Current_Price": 1058.55,
-      "Daily_RSI": 63.55,
-      "Weekly_RSI": 66.38,
-      "Monthly_RSI": 83.81
+      "Current_Price": 1011.0,
+      "Daily_RSI": 55.21,
+      "Weekly_RSI": 62.03,
+      "Monthly_RSI": 82.67
     },
     {
       "Symbol": "VOLTAMP",
-      "Current_Price": 9620.5,
-      "Daily_RSI": 44.33,
-      "Weekly_RSI": 45.84,
-      "Monthly_RSI": 52.77
+      "Current_Price": 9603.0,
+      "Daily_RSI": 45.73,
+      "Weekly_RSI": 45.88,
+      "Monthly_RSI": 52.79
     },
     {
       "Symbol": "MASTEK",
-      "Current_Price": 1450.8,
-      "Daily_RSI": 40.81,
-      "Weekly_RSI": 41.78,
-      "Monthly_RSI": 38.91
+      "Current_Price": 1558.4,
+      "Daily_RSI": 56.05,
+      "Weekly_RSI": 47.24,
+      "Monthly_RSI": 41.87
     },
     {
       "Symbol": "RALLIS",
-      "Current_Price": 182.6,
-      "Daily_RSI": 34.04,
-      "Weekly_RSI": 30.81,
-      "Monthly_RSI": 38.68
+      "Current_Price": 180.17,
+      "Daily_RSI": 34.85,
+      "Weekly_RSI": 29.56,
+      "Monthly_RSI": 38.28
     },
     {
       "Symbol": "SFL",
-      "Current_Price": 553.8,
-      "Daily_RSI": 39.18,
-      "Weekly_RSI": 41.11,
-      "Monthly_RSI": 41.76
+      "Current_Price": 528.35,
+      "Daily_RSI": 31.02,
+      "Weekly_RSI": 37.79,
+      "Monthly_RSI": 40.39
     },
     {
       "Symbol": "SPARC",
-      "Current_Price": 180.01,
-      "Daily_RSI": 40.53,
-      "Weekly_RSI": 46.03,
-      "Monthly_RSI": 49.8
+      "Current_Price": 175.39,
+      "Daily_RSI": 36.86,
+      "Weekly_RSI": 44.68,
+      "Monthly_RSI": 48.96
     },
     {
       "Symbol": "GOLDIAM",
-      "Current_Price": 281.15,
-      "Daily_RSI": 36.37,
-      "Weekly_RSI": 41.31,
-      "Monthly_RSI": 51.84
+      "Current_Price": 278.8,
+      "Daily_RSI": 35.77,
+      "Weekly_RSI": 41.22,
+      "Monthly_RSI": 51.8
     },
     {
       "Symbol": "LATENTVIEW",
-      "Current_Price": 193.34,
-      "Daily_RSI": 37.9,
-      "Weekly_RSI": 26.75,
-      "Monthly_RSI": 32.96
+      "Current_Price": 198.88,
+      "Daily_RSI": 45.28,
+      "Weekly_RSI": 30.21,
+      "Monthly_RSI": 33.53
     },
     {
       "Symbol": "PTC",
-      "Current_Price": 136.29,
-      "Daily_RSI": 42.83,
-      "Weekly_RSI": 41.85,
-      "Monthly_RSI": 48.38
+      "Current_Price": 135.21,
+      "Daily_RSI": 40.2,
+      "Weekly_RSI": 41.17,
+      "Monthly_RSI": 47.97
     },
     {
       "Symbol": "SUNDRMFAST",
-      "Current_Price": 1033.5,
-      "Daily_RSI": 46.13,
-      "Weekly_RSI": 47.76,
-      "Monthly_RSI": 51.66
+      "Current_Price": 1074.2,
+      "Daily_RSI": 57.58,
+      "Weekly_RSI": 52.5,
+      "Monthly_RSI": 53.92
     },
     {
       "Symbol": "TTKPRESTIG",
-      "Current_Price": 500.85,
-      "Daily_RSI": 35.74,
-      "Weekly_RSI": 41.27,
-      "Monthly_RSI": 40.27
+      "Current_Price": 518.25,
+      "Daily_RSI": 45.52,
+      "Weekly_RSI": 44.71,
+      "Monthly_RSI": 41.64
     },
     {
       "Symbol": "SWSOLAR",
-      "Current_Price": 164.49,
-      "Daily_RSI": 53.14,
-      "Weekly_RSI": 43.57,
-      "Monthly_RSI": 39.63
+      "Current_Price": 159.81,
+      "Daily_RSI": 47.2,
+      "Weekly_RSI": 41.4,
+      "Monthly_RSI": 39.16
     },
     {
       "Symbol": "MANORAMA",
-      "Current_Price": 1802.0,
-      "Daily_RSI": 39.93,
-      "Weekly_RSI": 50.98,
-      "Monthly_RSI": 64.29
+      "Current_Price": 1810.1,
+      "Daily_RSI": 43.95,
+      "Weekly_RSI": 51.53,
+      "Monthly_RSI": 64.76
     },
     {
       "Symbol": "SUPRIYA",
-      "Current_Price": 665.0,
-      "Daily_RSI": 42.56,
-      "Weekly_RSI": 40.2,
-      "Monthly_RSI": 48.1
+      "Current_Price": 711.55,
+      "Daily_RSI": 53.87,
+      "Weekly_RSI": 44.91,
+      "Monthly_RSI": 50.23
     },
     {
       "Symbol": "RTNPOWER",
-      "Current_Price": 6.46,
-      "Daily_RSI": 47.15,
-      "Weekly_RSI": 32.98,
-      "Monthly_RSI": 38.97
+      "Current_Price": 6.47,
+      "Daily_RSI": 49.02,
+      "Weekly_RSI": 33.83,
+      "Monthly_RSI": 39.21
     },
     {
       "Symbol": "IMFA",
-      "Current_Price": 991.9,
-      "Daily_RSI": 29.83,
-      "Weekly_RSI": 29.95,
-      "Monthly_RSI": 48.54
+      "Current_Price": 987.45,
+      "Daily_RSI": 32.17,
+      "Weekly_RSI": 29.7,
+      "Monthly_RSI": 48.4
     },
     {
       "Symbol": "ELLEN",
-      "Current_Price": 286.8,
-      "Daily_RSI": 45.09,
-      "Weekly_RSI": 44.41,
-      "Monthly_RSI": 34.64
+      "Current_Price": 271.05,
+      "Daily_RSI": 37.73,
+      "Weekly_RSI": 41.5,
+      "Monthly_RSI": 32.75
     },
     {
       "Symbol": "ALKYLAMINE",
-      "Current_Price": 1514.5,
-      "Daily_RSI": 39.04,
-      "Weekly_RSI": 37.25,
-      "Monthly_RSI": 42.98
+      "Current_Price": 1485.7,
+      "Daily_RSI": 37.52,
+      "Weekly_RSI": 35.79,
+      "Monthly_RSI": 42.37
     },
     {
       "Symbol": "TARC",
-      "Current_Price": 129.45,
-      "Daily_RSI": 56.86,
-      "Weekly_RSI": 52.12,
-      "Monthly_RSI": 47.83
+      "Current_Price": 122.0,
+      "Daily_RSI": 46.57,
+      "Weekly_RSI": 47.15,
+      "Monthly_RSI": 46.02
     },
     {
       "Symbol": "TARC",
-      "Current_Price": 129.45,
-      "Daily_RSI": 56.86,
-      "Weekly_RSI": 52.12,
-      "Monthly_RSI": 47.83
+      "Current_Price": 122.0,
+      "Daily_RSI": 46.57,
+      "Weekly_RSI": 47.15,
+      "Monthly_RSI": 46.02
     },
     {
       "Symbol": "GAEL",
-      "Current_Price": 134.39,
-      "Daily_RSI": 31.27,
-      "Weekly_RSI": 40.41,
-      "Monthly_RSI": 48.03
+      "Current_Price": 132.81,
+      "Daily_RSI": 32.97,
+      "Weekly_RSI": 39.89,
+      "Monthly_RSI": 47.56
     },
     {
       "Symbol": "WAAREERTL",
-      "Current_Price": 729.15,
-      "Daily_RSI": 47.84,
-      "Weekly_RSI": 41.27,
-      "Monthly_RSI": 37.83
+      "Current_Price": 715.3,
+      "Daily_RSI": 45.21,
+      "Weekly_RSI": 40.09,
+      "Monthly_RSI": 37.12
     },
     {
       "Symbol": "ZAGGLE",
-      "Current_Price": 158.42,
-      "Daily_RSI": 45.99,
-      "Weekly_RSI": 37.03,
-      "Monthly_RSI": 36.17
+      "Current_Price": 166.1,
+      "Daily_RSI": 52.97,
+      "Weekly_RSI": 40.62,
+      "Monthly_RSI": 36.98
     },
     {
       "Symbol": "EMBDL",
-      "Current_Price": 50.04,
-      "Daily_RSI": 43.03,
-      "Weekly_RSI": 40.7,
-      "Monthly_RSI": 39.07
+      "Current_Price": 49.79,
+      "Daily_RSI": 44.7,
+      "Weekly_RSI": 40.55,
+      "Monthly_RSI": 39.04
     },
     {
       "Symbol": "QUESS",
-      "Current_Price": 337.95,
-      "Daily_RSI": 54.82,
-      "Weekly_RSI": 60.17,
-      "Monthly_RSI": 51.05
+      "Current_Price": 338.05,
+      "Daily_RSI": 53.23,
+      "Weekly_RSI": 60.22,
+      "Monthly_RSI": 51.06
     },
     {
       "Symbol": "UTLSOLAR",
-      "Current_Price": 326.4,
-      "Daily_RSI": 48.84,
-      "Weekly_RSI": 45.35,
+      "Current_Price": 303.25,
+      "Daily_RSI": 42.77,
+      "Weekly_RSI": 41.85,
       "Monthly_RSI": null
     },
     {
       "Symbol": "TRANSRAILL",
-      "Current_Price": 417.15,
-      "Daily_RSI": 39.86,
-      "Weekly_RSI": 39.56,
-      "Monthly_RSI": 40.78
+      "Current_Price": 410.15,
+      "Daily_RSI": 36.29,
+      "Weekly_RSI": 38.27,
+      "Monthly_RSI": 40.28
     },
     {
       "Symbol": "CAMPUS",
-      "Current_Price": 203.56,
-      "Daily_RSI": 58.35,
-      "Weekly_RSI": 45.09,
-      "Monthly_RSI": 40.26
+      "Current_Price": 205.48,
+      "Daily_RSI": 58.02,
+      "Weekly_RSI": 44.77,
+      "Monthly_RSI": 40.11
     },
     {
       "Symbol": "MOIL",
-      "Current_Price": 226.61,
-      "Daily_RSI": 57.45,
-      "Weekly_RSI": 39.05,
-      "Monthly_RSI": 40.17
+      "Current_Price": 234.29,
+      "Daily_RSI": 61.51,
+      "Weekly_RSI": 43.87,
+      "Monthly_RSI": 41.61
     },
     {
       "Symbol": "ELECTCAST",
-      "Current_Price": 62.14,
-      "Daily_RSI": 32.29,
-      "Weekly_RSI": 38.25,
-      "Monthly_RSI": 39.76
+      "Current_Price": 62.11,
+      "Daily_RSI": 35.37,
+      "Weekly_RSI": 38.45,
+      "Monthly_RSI": 39.8
     },
     {
       "Symbol": "ATLANTAELE",
-      "Current_Price": 1401.8,
-      "Daily_RSI": 37.1,
-      "Weekly_RSI": 42.16,
-      "Monthly_RSI": 53.72
+      "Current_Price": 1308.6,
+      "Daily_RSI": 31.32,
+      "Weekly_RSI": 38.36,
+      "Monthly_RSI": 50.49
     },
     {
       "Symbol": "RCF",
-      "Current_Price": 101.58,
-      "Daily_RSI": 44.73,
-      "Weekly_RSI": 39.0,
-      "Monthly_RSI": 40.95
+      "Current_Price": 99.37,
+      "Daily_RSI": 38.83,
+      "Weekly_RSI": 37.34,
+      "Monthly_RSI": 40.35
     },
     {
       "Symbol": "JKPAPER",
-      "Current_Price": 357.0,
-      "Daily_RSI": 45.69,
-      "Weekly_RSI": 45.18,
-      "Monthly_RSI": 48.82
+      "Current_Price": 352.4,
+      "Daily_RSI": 44.3,
+      "Weekly_RSI": 44.74,
+      "Monthly_RSI": 48.51
     },
     {
       "Symbol": "ROUTE",
-      "Current_Price": 436.35,
-      "Daily_RSI": 51.04,
-      "Weekly_RSI": 41.39,
-      "Monthly_RSI": 28.27
+      "Current_Price": 429.5,
+      "Daily_RSI": 46.51,
+      "Weekly_RSI": 40.64,
+      "Monthly_RSI": 27.99
     },
     {
       "Symbol": "NEPHROPLUS",
-      "Current_Price": 680.15,
-      "Daily_RSI": 60.55,
-      "Weekly_RSI": 56.63,
+      "Current_Price": 676.6,
+      "Daily_RSI": 57.81,
+      "Weekly_RSI": 55.25,
       "Monthly_RSI": null
     },
     {
       "Symbol": "FINPIPE",
-      "Current_Price": 140.82,
-      "Daily_RSI": 41.32,
-      "Weekly_RSI": 37.53,
-      "Monthly_RSI": 39.05
+      "Current_Price": 140.73,
+      "Daily_RSI": 41.92,
+      "Weekly_RSI": 36.63,
+      "Monthly_RSI": 38.75
     },
     {
       "Symbol": "INDIAGLYCO",
-      "Current_Price": 281.1,
-      "Daily_RSI": 43.16,
-      "Weekly_RSI": 30.28,
-      "Monthly_RSI": 36.11
+      "Current_Price": 272.85,
+      "Daily_RSI": 41.48,
+      "Weekly_RSI": 29.94,
+      "Monthly_RSI": 35.79
     },
     {
       "Symbol": "SUNFLAG",
-      "Current_Price": 397.7,
-      "Daily_RSI": 56.5,
-      "Weekly_RSI": 57.4,
-      "Monthly_RSI": 60.61
+      "Current_Price": 399.85,
+      "Daily_RSI": 56.74,
+      "Weekly_RSI": 56.3,
+      "Monthly_RSI": 60.12
     },
     {
       "Symbol": "SAMHI",
-      "Current_Price": 152.52,
-      "Daily_RSI": 43.84,
-      "Weekly_RSI": 45.03,
-      "Monthly_RSI": 44.43
+      "Current_Price": 160.37,
+      "Daily_RSI": 56.09,
+      "Weekly_RSI": 50.6,
+      "Monthly_RSI": 46.83
     },
     {
       "Symbol": "PARKHOSPS",
-      "Current_Price": 230.53,
-      "Daily_RSI": 41.07,
-      "Weekly_RSI": 42.95,
+      "Current_Price": 236.08,
+      "Daily_RSI": 46.9,
+      "Weekly_RSI": 44.41,
       "Monthly_RSI": null
     },
     {
       "Symbol": "PDSL",
-      "Current_Price": 465.35,
-      "Daily_RSI": 71.24,
-      "Weekly_RSI": 75.31,
-      "Monthly_RSI": 59.06
+      "Current_Price": 460.25,
+      "Daily_RSI": 61.75,
+      "Weekly_RSI": 73.3,
+      "Monthly_RSI": 58.43
     },
     {
       "Symbol": "JUSTDIAL",
-      "Current_Price": 694.75,
-      "Daily_RSI": 53.96,
-      "Weekly_RSI": 54.93,
-      "Monthly_RSI": 47.81
+      "Current_Price": 704.75,
+      "Daily_RSI": 55.02,
+      "Weekly_RSI": 56.36,
+      "Monthly_RSI": 48.56
     },
     {
       "Symbol": "RAYMONDLSL",
-      "Current_Price": 541.15,
-      "Daily_RSI": 45.17,
+      "Current_Price": 541.95,
+      "Daily_RSI": 47.87,
       "Weekly_RSI": 34.99,
       "Monthly_RSI": 25.57
     },
     {
       "Symbol": "GRINDWELL",
-      "Current_Price": 1735.2,
-      "Daily_RSI": 34.73,
-      "Weekly_RSI": 39.94,
-      "Monthly_RSI": 47.74
+      "Current_Price": 1733.8,
+      "Daily_RSI": 36.91,
+      "Weekly_RSI": 39.57,
+      "Monthly_RSI": 47.55
     },
     {
       "Symbol": "VIPIND",
-      "Current_Price": 242.41,
-      "Daily_RSI": 42.67,
-      "Weekly_RSI": 29.54,
-      "Monthly_RSI": 30.1
+      "Current_Price": 227.58,
+      "Daily_RSI": 33.91,
+      "Weekly_RSI": 26.24,
+      "Monthly_RSI": 28.88
     },
     {
       "Symbol": "SBFC",
-      "Current_Price": 82.05,
-      "Daily_RSI": 39.7,
-      "Weekly_RSI": 40.1,
-      "Monthly_RSI": 42.86
+      "Current_Price": 79.96,
+      "Daily_RSI": 37.67,
+      "Weekly_RSI": 38.16,
+      "Monthly_RSI": 41.74
     },
     {
       "Symbol": "GSFC",
-      "Current_Price": 134.6,
-      "Daily_RSI": 37.64,
-      "Weekly_RSI": 36.26,
-      "Monthly_RSI": 39.17
+      "Current_Price": 135.26,
+      "Daily_RSI": 40.89,
+      "Weekly_RSI": 37.01,
+      "Monthly_RSI": 39.35
     },
     {
       "Symbol": "RENUKA",
-      "Current_Price": 20.77,
-      "Daily_RSI": 63.09,
-      "Weekly_RSI": 46.86,
-      "Monthly_RSI": 39.55
+      "Current_Price": 19.93,
+      "Daily_RSI": 55.76,
+      "Weekly_RSI": 44.04,
+      "Monthly_RSI": 38.05
     },
     {
       "Symbol": "ADVENZYMES",
-      "Current_Price": 287.4,
-      "Daily_RSI": 55.3,
-      "Weekly_RSI": 47.08,
-      "Monthly_RSI": 46.36
+      "Current_Price": 291.3,
+      "Daily_RSI": 56.98,
+      "Weekly_RSI": 48.7,
+      "Monthly_RSI": 46.94
     },
     {
       "Symbol": "PFIZER",
-      "Current_Price": 3735.0,
-      "Daily_RSI": 39.53,
-      "Weekly_RSI": 34.48,
-      "Monthly_RSI": 39.71
+      "Current_Price": 3774.0,
+      "Daily_RSI": 46.19,
+      "Weekly_RSI": 36.91,
+      "Monthly_RSI": 40.34
     },
     {
       "Symbol": "KNRCON",
-      "Current_Price": 101.53,
-      "Daily_RSI": 41.01,
-      "Weekly_RSI": 37.23,
-      "Monthly_RSI": 31.45
+      "Current_Price": 99.19,
+      "Daily_RSI": 39.43,
+      "Weekly_RSI": 35.95,
+      "Monthly_RSI": 31.04
     },
     {
       "Symbol": "ACI",
-      "Current_Price": 480.15,
-      "Daily_RSI": 64.83,
-      "Weekly_RSI": 48.06,
-      "Monthly_RSI": 41.76
+      "Current_Price": 529.1,
+      "Daily_RSI": 68.69,
+      "Weekly_RSI": 57.02,
+      "Monthly_RSI": 47.39
     },
     {
       "Symbol": "CERA",
-      "Current_Price": 4990.0,
-      "Daily_RSI": 49.04,
-      "Weekly_RSI": 43.32,
-      "Monthly_RSI": 44.13
+      "Current_Price": 4903.5,
+      "Daily_RSI": 43.41,
+      "Weekly_RSI": 41.46,
+      "Monthly_RSI": 43.43
     },
     {
       "Symbol": "HCG",
-      "Current_Price": 635.55,
-      "Daily_RSI": 56.89,
-      "Weekly_RSI": 50.32,
-      "Monthly_RSI": 54.93
+      "Current_Price": 601.15,
+      "Daily_RSI": 43.58,
+      "Weekly_RSI": 45.04,
+      "Monthly_RSI": 51.97
     },
     {
       "Symbol": "BIRLACORPN",
-      "Current_Price": 806.65,
-      "Daily_RSI": 45.61,
-      "Weekly_RSI": 38.76,
-      "Monthly_RSI": 37.4
+      "Current_Price": 828.8,
+      "Daily_RSI": 54.68,
+      "Weekly_RSI": 42.96,
+      "Monthly_RSI": 38.57
     },
     {
       "Symbol": "LXCHEM",
-      "Current_Price": 150.07,
-      "Daily_RSI": 41.84,
-      "Weekly_RSI": 41.13,
-      "Monthly_RSI": 41.47
+      "Current_Price": 154.04,
+      "Daily_RSI": 47.65,
+      "Weekly_RSI": 44.09,
+      "Monthly_RSI": 42.55
     },
     {
       "Symbol": "REFEX",
-      "Current_Price": 209.33,
-      "Daily_RSI": 40.04,
-      "Weekly_RSI": 34.55,
-      "Monthly_RSI": 42.19
+      "Current_Price": 201.79,
+      "Daily_RSI": 34.23,
+      "Weekly_RSI": 32.83,
+      "Monthly_RSI": 41.27
     },
     {
       "Symbol": "JYOTHYLAB",
-      "Current_Price": 203.82,
-      "Daily_RSI": 62.81,
-      "Weekly_RSI": 52.07,
-      "Monthly_RSI": 40.87
+      "Current_Price": 202.14,
+      "Daily_RSI": 57.22,
+      "Weekly_RSI": 50.47,
+      "Monthly_RSI": 40.33
     },
     {
       "Symbol": "NFL",
-      "Current_Price": 62.98,
-      "Daily_RSI": 47.58,
-      "Weekly_RSI": 40.74,
-      "Monthly_RSI": 40.99
+      "Current_Price": 62.4,
+      "Daily_RSI": 45.02,
+      "Weekly_RSI": 39.87,
+      "Monthly_RSI": 40.75
     },
     {
       "Symbol": "MAPMYINDIA",
-      "Current_Price": 793.05,
-      "Daily_RSI": 36.49,
-      "Weekly_RSI": 38.47,
-      "Monthly_RSI": 36.65
+      "Current_Price": 793.8,
+      "Daily_RSI": 37.69,
+      "Weekly_RSI": 38.44,
+      "Monthly_RSI": 36.64
     },
     {
       "Symbol": "KANSAINER",
-      "Current_Price": 189.03,
-      "Daily_RSI": 45.05,
-      "Weekly_RSI": 46.03,
-      "Monthly_RSI": 40.83
+      "Current_Price": 192.15,
+      "Daily_RSI": 49.28,
+      "Weekly_RSI": 47.5,
+      "Monthly_RSI": 41.33
     },
     {
       "Symbol": "NETWORK18",
-      "Current_Price": 24.87,
-      "Daily_RSI": 45.15,
-      "Weekly_RSI": 38.25,
-      "Monthly_RSI": 33.14
+      "Current_Price": 23.63,
+      "Daily_RSI": 35.91,
+      "Weekly_RSI": 35.74,
+      "Monthly_RSI": 32.51
     },
     {
       "Symbol": "ERIS",
-      "Current_Price": 1279.0,
-      "Daily_RSI": 51.56,
-      "Weekly_RSI": 48.34,
-      "Monthly_RSI": 48.75
+      "Current_Price": 1243.6,
+      "Daily_RSI": 42.34,
+      "Weekly_RSI": 45.62,
+      "Monthly_RSI": 47.38
     },
     {
       "Symbol": "RELAXO",
-      "Current_Price": 265.95,
-      "Daily_RSI": 39.89,
-      "Weekly_RSI": 36.75,
-      "Monthly_RSI": 31.35
+      "Current_Price": 254.75,
+      "Daily_RSI": 32.99,
+      "Weekly_RSI": 34.76,
+      "Monthly_RSI": 30.66
     },
     {
       "Symbol": "KITEX",
-      "Current_Price": 185.11,
-      "Daily_RSI": 78.93,
-      "Weekly_RSI": 68.2,
-      "Monthly_RSI": 55.4
+      "Current_Price": 169.02,
+      "Daily_RSI": 62.63,
+      "Weekly_RSI": 60.34,
+      "Monthly_RSI": 52.57
     },
     {
       "Symbol": "SHAREINDIA",
-      "Current_Price": 174.09,
-      "Daily_RSI": 43.84,
-      "Weekly_RSI": 49.48,
-      "Monthly_RSI": 48.28
+      "Current_Price": 167.83,
+      "Daily_RSI": 37.51,
+      "Weekly_RSI": 47.28,
+      "Monthly_RSI": 47.21
     },
     {
       "Symbol": "GOKULAGRO",
-      "Current_Price": 203.67,
-      "Daily_RSI": 37.7,
-      "Weekly_RSI": 44.32,
-      "Monthly_RSI": 56.52
+      "Current_Price": 198.79,
+      "Daily_RSI": 31.64,
+      "Weekly_RSI": 43.02,
+      "Monthly_RSI": 55.74
     },
     {
       "Symbol": "OSWALPUMPS",
-      "Current_Price": 219.22,
-      "Daily_RSI": 44.88,
-      "Weekly_RSI": 30.69,
-      "Monthly_RSI": 25.45
+      "Current_Price": 223.42,
+      "Daily_RSI": 48.33,
+      "Weekly_RSI": 32.53,
+      "Monthly_RSI": 26.11
     },
     {
       "Symbol": "EIEL",
-      "Current_Price": 170.23,
-      "Daily_RSI": 50.22,
-      "Weekly_RSI": 41.93,
-      "Monthly_RSI": 39.06
+      "Current_Price": 171.48,
+      "Daily_RSI": 52.56,
+      "Weekly_RSI": 43.38,
+      "Monthly_RSI": 39.76
     },
     {
       "Symbol": "CEIGALL",
-      "Current_Price": 376.65,
-      "Daily_RSI": 46.69,
-      "Weekly_RSI": 54.96,
-      "Monthly_RSI": 60.76
+      "Current_Price": 389.95,
+      "Daily_RSI": 56.18,
+      "Weekly_RSI": 57.94,
+      "Monthly_RSI": 62.52
     },
     {
       "Symbol": "DBREALTY",
-      "Current_Price": 79.87,
-      "Daily_RSI": 39.84,
-      "Weekly_RSI": 35.42,
-      "Monthly_RSI": 38.91
+      "Current_Price": 84.89,
+      "Daily_RSI": 55.68,
+      "Weekly_RSI": 40.62,
+      "Monthly_RSI": 40.02
     },
     {
       "Symbol": "STYLAMIND",
-      "Current_Price": 3261.8,
-      "Daily_RSI": 53.78,
-      "Weekly_RSI": 54.05,
-      "Monthly_RSI": 65.63
+      "Current_Price": 3298.4,
+      "Daily_RSI": 53.85,
+      "Weekly_RSI": 54.69,
+      "Monthly_RSI": 65.89
     },
     {
       "Symbol": "HGINFRA",
-      "Current_Price": 395.2,
-      "Daily_RSI": 45.2,
-      "Weekly_RSI": 32.1,
-      "Monthly_RSI": 31.97
+      "Current_Price": 369.55,
+      "Daily_RSI": 30.83,
+      "Weekly_RSI": 28.07,
+      "Monthly_RSI": 30.79
     },
     {
       "Symbol": "SPLPETRO",
-      "Current_Price": 687.6,
-      "Daily_RSI": 41.7,
-      "Weekly_RSI": 44.49,
-      "Monthly_RSI": 50.42
+      "Current_Price": 684.2,
+      "Daily_RSI": 41.8,
+      "Weekly_RSI": 43.41,
+      "Monthly_RSI": 49.85
     },
     {
       "Symbol": "NIVABUPA",
-      "Current_Price": 72.85,
-      "Daily_RSI": 40.51,
-      "Weekly_RSI": 40.9,
-      "Monthly_RSI": 42.59
+      "Current_Price": 72.5,
+      "Daily_RSI": 42.7,
+      "Weekly_RSI": 40.6,
+      "Monthly_RSI": 42.4
     },
     {
       "Symbol": "PICCADIL",
-      "Current_Price": 498.95,
-      "Daily_RSI": 28.26,
-      "Weekly_RSI": 36.77,
-      "Monthly_RSI": 40.97
+      "Current_Price": 468.05,
+      "Daily_RSI": 24.59,
+      "Weekly_RSI": 33.78,
+      "Monthly_RSI": 38.68
     },
     {
       "Symbol": "IFBIND",
-      "Current_Price": 1128.5,
-      "Daily_RSI": 52.29,
-      "Weekly_RSI": 43.62,
-      "Monthly_RSI": 46.01
+      "Current_Price": 1202.4,
+      "Daily_RSI": 65.35,
+      "Weekly_RSI": 50.04,
+      "Monthly_RSI": 47.77
     },
     {
       "Symbol": "VAIBHAVGBL",
-      "Current_Price": 149.97,
-      "Daily_RSI": 27.48,
-      "Weekly_RSI": 29.79,
-      "Monthly_RSI": 37.46
+      "Current_Price": 148.07,
+      "Daily_RSI": 31.73,
+      "Weekly_RSI": 29.16,
+      "Monthly_RSI": 37.18
     },
     {
       "Symbol": "OMNI",
-      "Current_Price": 590.0,
-      "Daily_RSI": 52.16,
-      "Weekly_RSI": 56.54,
+      "Current_Price": 580.0,
+      "Daily_RSI": 49.31,
+      "Weekly_RSI": 55.14,
       "Monthly_RSI": null
     },
     {
       "Symbol": "VMART",
-      "Current_Price": 810.45,
-      "Daily_RSI": 62.55,
-      "Weekly_RSI": 57.68,
-      "Monthly_RSI": 54.73
+      "Current_Price": 781.3,
+      "Daily_RSI": 49.08,
+      "Weekly_RSI": 52.6,
+      "Monthly_RSI": 52.94
     },
     {
       "Symbol": "GODREJAGRO",
-      "Current_Price": 589.4,
-      "Daily_RSI": 48.16,
-      "Weekly_RSI": 48.1,
-      "Monthly_RSI": 48.43
+      "Current_Price": 575.9,
+      "Daily_RSI": 41.41,
+      "Weekly_RSI": 45.76,
+      "Monthly_RSI": 47.4
     },
     {
       "Symbol": "RATNAMANI",
-      "Current_Price": 2246.7,
-      "Daily_RSI": 35.4,
-      "Weekly_RSI": 41.28,
-      "Monthly_RSI": 43.68
+      "Current_Price": 2199.4,
+      "Daily_RSI": 34.11,
+      "Weekly_RSI": 39.7,
+      "Monthly_RSI": 42.74
     },
     {
       "Symbol": "CMRGREEN",
-      "Current_Price": 196.88,
-      "Daily_RSI": 39.82,
-      "Weekly_RSI": 37.44,
+      "Current_Price": 194.78,
+      "Daily_RSI": 39.44,
+      "Weekly_RSI": 36.5,
       "Monthly_RSI": null
     },
     {
       "Symbol": "RESPONIND",
-      "Current_Price": 133.56,
-      "Daily_RSI": 41.97,
-      "Weekly_RSI": 37.88,
-      "Monthly_RSI": 39.46
+      "Current_Price": 133.68,
+      "Daily_RSI": 44.49,
+      "Weekly_RSI": 38.37,
+      "Monthly_RSI": 39.66
     },
     {
       "Symbol": "CRAMC",
-      "Current_Price": 218.71,
-      "Daily_RSI": 41.95,
-      "Weekly_RSI": 41.27,
+      "Current_Price": 220.32,
+      "Daily_RSI": 47.38,
+      "Weekly_RSI": 41.33,
       "Monthly_RSI": NaN
     },
     {
       "Symbol": "LUMAXIND",
-      "Current_Price": 5400.5,
-      "Daily_RSI": 44.51,
-      "Weekly_RSI": 48.44,
-      "Monthly_RSI": 57.49
+      "Current_Price": 5412.0,
+      "Daily_RSI": 46.83,
+      "Weekly_RSI": 48.99,
+      "Monthly_RSI": 57.76
     },
     {
       "Symbol": "MANYAVAR",
-      "Current_Price": 490.6,
-      "Daily_RSI": 54.8,
-      "Weekly_RSI": 51.61,
-      "Monthly_RSI": 38.63
+      "Current_Price": 483.15,
+      "Daily_RSI": 49.68,
+      "Weekly_RSI": 50.51,
+      "Monthly_RSI": 38.18
     },
     {
       "Symbol": "POWERICA",
-      "Current_Price": 491.5,
-      "Daily_RSI": 48.86,
-      "Weekly_RSI": 44.77,
+      "Current_Price": 447.75,
+      "Daily_RSI": 33.2,
+      "Weekly_RSI": 38.69,
       "Monthly_RSI": null
     },
     {
       "Symbol": "HERITGFOOD",
-      "Current_Price": 364.55,
-      "Daily_RSI": 41.53,
-      "Weekly_RSI": 48.76,
-      "Monthly_RSI": 49.03
+      "Current_Price": 362.6,
+      "Daily_RSI": 41.68,
+      "Weekly_RSI": 47.71,
+      "Monthly_RSI": 48.58
     },
     {
       "Symbol": "DATAMATICS",
-      "Current_Price": 700.4,
-      "Daily_RSI": 44.96,
-      "Weekly_RSI": 42.69,
-      "Monthly_RSI": 49.29
+      "Current_Price": 705.6,
+      "Daily_RSI": 47.23,
+      "Weekly_RSI": 43.01,
+      "Monthly_RSI": 49.35
     },
     {
       "Symbol": "PURVA",
-      "Current_Price": 198.73,
-      "Daily_RSI": 47.15,
-      "Weekly_RSI": 43.76,
-      "Monthly_RSI": 43.07
+      "Current_Price": 198.31,
+      "Daily_RSI": 46.66,
+      "Weekly_RSI": 44.35,
+      "Monthly_RSI": 43.25
     },
     {
       "Symbol": "GUJALKALI",
-      "Current_Price": 588.95,
-      "Daily_RSI": 50.89,
-      "Weekly_RSI": 47.04,
-      "Monthly_RSI": 49.15
+      "Current_Price": 574.7,
+      "Daily_RSI": 45.55,
+      "Weekly_RSI": 43.8,
+      "Monthly_RSI": 47.7
     },
     {
       "Symbol": "INDIGOPNTS",
-      "Current_Price": 1123.6,
-      "Daily_RSI": 71.77,
-      "Weekly_RSI": 57.85,
-      "Monthly_RSI": 50.14
+      "Current_Price": 1099.4,
+      "Daily_RSI": 64.8,
+      "Weekly_RSI": 55.98,
+      "Monthly_RSI": 49.51
     },
     {
       "Symbol": "AVL",
-      "Current_Price": 538.15,
-      "Daily_RSI": 44.66,
-      "Weekly_RSI": 44.8,
-      "Monthly_RSI": 51.47
+      "Current_Price": 500.85,
+      "Daily_RSI": 31.04,
+      "Weekly_RSI": 38.67,
+      "Monthly_RSI": 46.67
     },
     {
       "Symbol": "JAIBALAJI",
-      "Current_Price": 60.52,
-      "Daily_RSI": 39.48,
-      "Weekly_RSI": 43.74,
-      "Monthly_RSI": 40.7
+      "Current_Price": 58.17,
+      "Daily_RSI": 33.67,
+      "Weekly_RSI": 41.61,
+      "Monthly_RSI": 40.03
     },
     {
       "Symbol": "WEWORK",
-      "Current_Price": 683.5,
-      "Daily_RSI": 49.86,
-      "Weekly_RSI": 54.69,
+      "Current_Price": 709.45,
+      "Daily_RSI": 57.29,
+      "Weekly_RSI": 58.97,
       "Monthly_RSI": NaN
     },
     {
       "Symbol": "WAKEFIT",
-      "Current_Price": 138.02,
-      "Daily_RSI": 54.47,
-      "Weekly_RSI": 48.44,
+      "Current_Price": 135.38,
+      "Daily_RSI": 47.81,
+      "Weekly_RSI": 46.54,
       "Monthly_RSI": null
     }
   ]
